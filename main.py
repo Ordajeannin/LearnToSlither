@@ -165,8 +165,57 @@ def train(episodes=1000):
     agent.save("models/q_model.json")
 
 
+def evaluate(model_path, episodes=100):
+    env = SnakeEnvironment()
+    agent = QAgent()
+
+    try:
+        agent.load(model_path)
+    except FileNotFoundError:
+        print(f"Modèle introuvable: {model_path}")
+        return
+
+    agent.epsilon = 0.0
+
+    rewards = []
+    lengths = []
+    steps_list = []
+
+    for episode in range(episodes):
+        env.reset()
+        state = env.get_compact_state()
+        total_reward = 0
+
+        while True:
+            action = agent.choose_action(state)
+            _, reward, done, info = env.step(action)
+
+            total_reward += reward
+
+            if done:
+                rewards.append(total_reward)
+                lengths.append(info["length"])
+                steps_list.append(info["steps"])
+                break
+
+            state = env.get_compact_state()
+
+    avg_reward = sum(rewards) / len(rewards)
+    avg_length = sum(lengths) / len(lengths)
+    avg_steps = sum(steps_list) / len(steps_list)
+
+    print("\n=== EVALUATION ===")
+    print(f"Episodes      : {episodes}")
+    print(f"Average reward: {avg_reward:.2f}")
+    print(f"Average length: {avg_length:.2f}")
+    print(f"Max length    : {max(lengths)}")
+    print(f"Average steps : {avg_steps:.2f}")
+
+
 def main():
-    mode = input("Mode [manual/manual-gui/random/train/play/play-gui] > ").strip().lower()
+    mode = input(
+        "Mode [manual/manual-gui/random/train/play/play-gui/evaluate] > "
+    ).strip().lower()
 
     if mode == "manual":
         run_manual_game()
@@ -180,6 +229,8 @@ def main():
         play("models/q_model.json")
     elif mode == "play-gui":
         play_gui("models/q_model.json")
+    elif mode == "evaluate":
+        evaluate("models/q_model.json", episodes=100)
     else:
         print("Mode inconnu.")
 

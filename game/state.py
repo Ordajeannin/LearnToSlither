@@ -1,4 +1,4 @@
-from constants import EMPTY, WALL, HEAD, BODY, GREEN, RED, UP, LEFT, DOWN, RIGHT
+from constants import EMPTY, WALL, BODY, GREEN, RED, UP, LEFT, DOWN, RIGHT
 
 
 def build_vision_lines(head, snake_body, green_apples, red_apples, board_size):

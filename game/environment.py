@@ -1,29 +1,29 @@
 import random
 
 from constants import (
-    BOARD_SIZE,
-    GREEN_APPLE_COUNT,
-    RED_APPLE_COUNT,
-    INITIAL_SNAKE_LENGTH,
-    EMPTY,
-    HEAD,
-    BODY,
-    GREEN,
-    RED,
     ACTIONS,
+    BOARD_SIZE,
+    BODY,
     DIRECTION_VECTORS,
-    OPPOSITE_ACTION,
-    UP,
-    LEFT,
     DOWN,
-    RIGHT,
-    REWARD_GREEN,
-    REWARD_RED,
-    REWARD_EMPTY,
+    EMPTY,
+    GREEN,
+    GREEN_APPLE_COUNT,
+    HEAD,
+    INITIAL_SNAKE_LENGTH,
+    LEFT,
+    OPPOSITE_ACTION,
+    RED,
+    RED_APPLE_COUNT,
     REWARD_DEAD,
-    REWARD_MOVE_CLOSER,
+    REWARD_EMPTY,
+    REWARD_GREEN,
     REWARD_MOVE_AWAY,
+    REWARD_MOVE_CLOSER,
+    REWARD_RED,
     REWARD_SAME_DISTANCE,
+    RIGHT,
+    UP,
 )
 from game.entities import Position
 from game.state import build_vision_lines, encode_state
@@ -54,7 +54,6 @@ class SnakeEnvironment:
 
         self.max_length = len(self.snake)
         self.last_action = self._infer_initial_direction()
-
         return self.get_state()
 
     def _all_empty_positions(self):
@@ -137,6 +136,39 @@ class SnakeEnvironment:
             0 <= pos.col < self.board_size
         )
 
+    def _is_danger(self, pos):
+        if not self._in_bounds(pos):
+            return True
+        if pos in self.snake[1:]:
+            return True
+        return False
+
+    def _get_relative_directions(self):
+        if self.last_action == UP:
+            return UP, LEFT, RIGHT
+        if self.last_action == DOWN:
+            return DOWN, RIGHT, LEFT
+        if self.last_action == LEFT:
+            return LEFT, DOWN, UP
+        return RIGHT, UP, DOWN
+
+    def _get_closest_green_apple(self):
+        head = self.get_head()
+
+        if not self.green_apples:
+            return None
+
+        return min(
+            self.green_apples,
+            key=lambda apple: (
+                abs(apple.row - head.row) +
+                abs(apple.col - head.col)
+            ),
+        )
+
+    def _manhattan_distance(self, pos1, pos2):
+        return abs(pos1.row - pos2.row) + abs(pos1.col - pos2.col)
+
     def get_head(self):
         return self.snake[0]
 
@@ -159,14 +191,70 @@ class SnakeEnvironment:
             board_size=self.board_size,
         )
 
+    def get_compact_state(self):
+        head = self.get_head()
+
+        dir_up = self.last_action == UP
+        dir_down = self.last_action == DOWN
+        dir_left = self.last_action == LEFT
+        dir_right = self.last_action == RIGHT
+
+        front_action, left_action, right_action = (
+            self._get_relative_directions()
+        )
+
+        front_move = DIRECTION_VECTORS[front_action]
+        left_move = DIRECTION_VECTORS[left_action]
+        right_move = DIRECTION_VECTORS[right_action]
+
+        front_pos = head + front_move
+        left_pos = head + left_move
+        right_pos = head + right_move
+
+        danger_front = self._is_danger(front_pos)
+        danger_left = self._is_danger(left_pos)
+        danger_right = self._is_danger(right_pos)
+
+        apple = self._get_closest_green_apple()
+
+        if apple is None:
+            apple_up = False
+            apple_down = False
+            apple_left = False
+            apple_right = False
+        else:
+            apple_up = apple.row < head.row
+            apple_down = apple.row > head.row
+            apple_left = apple.col < head.col
+            apple_right = apple.col > head.col
+
+        return (
+            danger_front,
+            danger_left,
+            danger_right,
+            dir_up,
+            dir_down,
+            dir_left,
+            dir_right,
+            apple_up,
+            apple_down,
+            apple_left,
+            apple_right,
+        )
+
     def step(self, action):
         if self.done:
-            raise RuntimeError("Cannot call step() on a finished game. Call reset().")
+            raise RuntimeError(
+                "Cannot call step() on a finished game. Call reset()."
+            )
 
         if action not in ACTIONS:
             raise ValueError(f"Invalid action: {action}")
 
-        if self.last_action is not None and action == OPPOSITE_ACTION[self.last_action]:
+        if (
+            self.last_action is not None and
+            action == OPPOSITE_ACTION[self.last_action]
+        ):
             action = self.last_action
 
         self.steps += 1
@@ -174,8 +262,12 @@ class SnakeEnvironment:
         head = self.get_head()
         closest_green_before = self._get_closest_green_apple()
         distance_before = None
+
         if closest_green_before is not None:
-            distance_before = self._manhattan_distance(head, closest_green_before)
+            distance_before = self._manhattan_distance(
+                head,
+                closest_green_before,
+            )
 
         move = DIRECTION_VECTORS[action]
         new_head = head + move
@@ -242,10 +334,17 @@ class SnakeEnvironment:
         else:
             closest_green_after = self._get_closest_green_apple()
             distance_after = None
-            if closest_green_after is not None:
-                distance_after = self._manhattan_distance(new_head, closest_green_after)
 
-            if distance_before is not None and distance_after is not None:
+            if closest_green_after is not None:
+                distance_after = self._manhattan_distance(
+                    new_head,
+                    closest_green_after,
+                )
+
+            if (
+                distance_before is not None and
+                distance_after is not None
+            ):
                 if distance_after < distance_before:
                     reward += REWARD_MOVE_CLOSER
                 elif distance_after > distance_before:
@@ -263,7 +362,10 @@ class SnakeEnvironment:
         }
 
     def render_ascii(self):
-        grid = [[EMPTY for _ in range(self.board_size)] for _ in range(self.board_size)]
+        grid = [
+            [EMPTY for _ in range(self.board_size)]
+            for _ in range(self.board_size)
+        ]
 
         for pos in self.green_apples:
             grid[pos.row][pos.col] = GREEN
@@ -287,153 +389,3 @@ class SnakeEnvironment:
             lines.append(border)
 
         return "\n".join(lines)
-    
-
-    def get_compact_state(self):
-        head = self.get_head()
-
-        # direction actuelle
-        dir_up = self.last_action == "UP"
-        dir_down = self.last_action == "DOWN"
-        dir_left = self.last_action == "LEFT"
-        dir_right = self.last_action == "RIGHT"
-
-        def next_pos(action):
-            dr, dc = DIRECTION_VECTORS[action]
-            return Position(head.row + dr, head.col + dc)
-
-        def is_danger(pos):
-            if not self._in_bounds(pos):
-                return True
-            if pos in self.snake[1:]:
-                return True
-            return False
-
-        # directions relatives
-        if dir_up:
-            front = "UP"
-            left = "LEFT"
-            right = "RIGHT"
-        elif dir_down:
-            front = "DOWN"
-            left = "RIGHT"
-            right = "LEFT"
-        elif dir_left:
-            front = "LEFT"
-            left = "DOWN"
-            right = "UP"
-        else:  # RIGHT
-            front = "RIGHT"
-            left = "UP"
-            right = "DOWN"
-
-        danger_front = is_danger(next_pos(front))
-        danger_left = is_danger(next_pos(left))
-        danger_right = is_danger(next_pos(right))
-
-        # pomme verte la plus proche
-        if self.green_apples:
-            apple = min(
-                self.green_apples,
-                key=lambda p: abs(p.row - head.row) + abs(p.col - head.col)
-            )
-        else:
-            apple = head
-
-        apple_up = apple.row < head.row
-        apple_down = apple.row > head.row
-        apple_left = apple.col < head.col
-        apple_right = apple.col > head.col
-
-        return (
-            danger_front,
-            danger_left,
-            danger_right,
-            dir_up,
-            dir_down,
-            dir_left,
-            dir_right,
-            apple_up,
-            apple_down,
-            apple_left,
-            apple_right,
-        )
-    
-    def _is_danger(self, pos):
-        if not self._in_bounds(pos):
-            return True
-        if pos in self.snake[1:]:
-            return True
-        return False
-
-    def _get_relative_directions(self):
-        if self.last_action == UP:
-            return UP, LEFT, RIGHT
-        if self.last_action == DOWN:
-            return DOWN, RIGHT, LEFT
-        if self.last_action == LEFT:
-            return LEFT, DOWN, UP
-        return RIGHT, UP, DOWN
-
-    def _get_closest_green_apple(self):
-        head = self.get_head()
-
-        if not self.green_apples:
-            return None
-
-        return min(
-            self.green_apples,
-            key=lambda apple: abs(apple.row - head.row) + abs(apple.col - head.col)
-        )
-
-    def get_compact_state(self):
-        head = self.get_head()
-
-        dir_up = self.last_action == UP
-        dir_down = self.last_action == DOWN
-        dir_left = self.last_action == LEFT
-        dir_right = self.last_action == RIGHT
-
-        front_action, left_action, right_action = self._get_relative_directions()
-
-        front_move = DIRECTION_VECTORS[front_action]
-        left_move = DIRECTION_VECTORS[left_action]
-        right_move = DIRECTION_VECTORS[right_action]
-
-        front_pos = head + front_move
-        left_pos = head + left_move
-        right_pos = head + right_move
-
-        danger_front = self._is_danger(front_pos)
-        danger_left = self._is_danger(left_pos)
-        danger_right = self._is_danger(right_pos)
-
-        apple = self._get_closest_green_apple()
-
-        if apple is None:
-            apple_up = False
-            apple_down = False
-            apple_left = False
-            apple_right = False
-        else:
-            apple_up = apple.row < head.row
-            apple_down = apple.row > head.row
-            apple_left = apple.col < head.col
-            apple_right = apple.col > head.col
-
-        return (
-            danger_front,
-            danger_left,
-            danger_right,
-            dir_up,
-            dir_down,
-            dir_left,
-            dir_right,
-            apple_up,
-            apple_down,
-            apple_left,
-            apple_right,
-        )
-    
-    def _manhattan_distance(self, pos1, pos2):
-        return abs(pos1.row - pos2.row) + abs(pos1.col - pos2.col)
