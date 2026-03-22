@@ -1,0 +1,21 @@
+{
+  "alpha": 0.1,
+  "gamma": 0.95,
+  "epsilon": 0.995,
+  "epsilon_decay": 0.995,
+  "epsilon_min": 0.01,
+  "q_table": {
+    "[false, false, false, true, false, false, false, false, true, true, false]": {
+      "UP": -0.06,
+      "LEFT": 0.0,
+      "DOWN": -0.06,
+      "RIGHT": 0.0
+    },
+    "[true, false, false, true, false, false, false, false, true, true, false]": {
+      "UP": 0.0,
+      "LEFT": 0.0,
+      "DOWN": -10.0,
+      "RIGHT": 0.0
+    }
+  }
+}
