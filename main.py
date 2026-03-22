@@ -92,12 +92,34 @@ def play(model_path):
     agent.epsilon = 0.0
 
     env.reset()
-    state = env.get_compact_state()
+
+    labels = [
+        "danger_front",
+        "danger_left",
+        "danger_right",
+        "dir_up",
+        "dir_down",
+        "dir_left",
+        "dir_right",
+        "apple_up",
+        "apple_down",
+        "apple_left",
+        "apple_right",
+    ]
 
     while True:
         print()
         print(env.render_ascii())
-        print(format_vision_for_terminal(env.get_vision()))
+
+        vision = env.get_vision()
+        print(format_vision_for_terminal(vision))
+
+        state = env.get_compact_state()
+        print("STATE:", state)
+
+        for name, value in zip(labels, state):
+            print(f"{name}: {value}")
+
         print()
 
         action = agent.choose_action(state)
@@ -112,8 +134,6 @@ def play(model_path):
         if done:
             print("GAME OVER")
             break
-
-        state = env.get_compact_state()
 
 
 def play_gui(model_path):

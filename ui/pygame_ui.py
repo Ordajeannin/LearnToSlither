@@ -1,5 +1,7 @@
 import pygame
 
+from game.state import format_vision_for_terminal
+
 from constants import (
     BOARD_SIZE,
     CELL_SIZE,
@@ -343,6 +345,20 @@ class PygameUI:
         self.env.reset()
         state = self.env.get_compact_state()
 
+        labels = [
+            "danger_front",
+            "danger_left",
+            "danger_right",
+            "dir_up",
+            "dir_down",
+            "dir_left",
+            "dir_right",
+            "apple_up",
+            "apple_down",
+            "apple_left",
+            "apple_right",
+        ]
+
         fps = FPS_PLAY
         paused = False
         step_mode = False
@@ -387,7 +403,21 @@ class PygameUI:
                 should_advance = not paused
 
             if should_advance:
+                print()
+                print(self.env.render_ascii())
+
+                vision = self.env.get_vision()
+                print(format_vision_for_terminal(vision))
+
+                state = self.env.get_compact_state()
+                print("STATE:", state)
+
+                for name, value in zip(labels, state):
+                    print(f"{name}: {value}")
+
                 action = agent.choose_action(state)
+                print(f"Action: {action}")
+
                 _, reward, done, info = self.env.step(action)
 
                 if done:

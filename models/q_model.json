@@ -5,1535 +5,1523 @@
   "epsilon_decay": 0.995,
   "epsilon_min": 0.01,
   "q_table": {
-    "[false, false, false, true, false, false, false, false, true, true, false]": {
-      "UP": 8.676387499680247,
-      "LEFT": 25.74554035362302,
-      "DOWN": 5.283929389582747,
-      "RIGHT": 4.69151966771159
-    },
-    "[true, false, false, true, false, false, false, false, true, true, false]": {
-      "UP": -40.951,
-      "LEFT": 24.476160602427246,
-      "DOWN": -46.8559,
-      "RIGHT": -0.6910126479603541
-    },
     "[false, false, false, false, true, false, false, true, false, false, false]": {
-      "UP": 0.1262107586021095,
-      "LEFT": -0.08716630833360783,
-      "DOWN": 0.7086230888052495,
-      "RIGHT": 20.3758918145708
+      "UP": -0.26872804618155527,
+      "LEFT": 16.023761164979977,
+      "DOWN": -0.2873474475518281,
+      "RIGHT": -0.13297160672884079
     },
-    "[false, false, false, false, false, false, true, true, false, true, false]": {
-      "UP": 27.97049001677397,
-      "LEFT": 6.809930126266021,
-      "DOWN": 4.236673929991033,
-      "RIGHT": 10.181363585164947
-    },
-    "[false, false, false, true, false, false, false, true, false, true, false]": {
-      "UP": 24.018179900818573,
-      "LEFT": 21.65969648683984,
-      "DOWN": 27.98727055618255,
-      "RIGHT": 17.398403994919747
-    },
-    "[true, false, false, false, false, false, true, true, false, true, false]": {
-      "UP": 23.326648988769467,
-      "LEFT": -65.13215599,
-      "DOWN": 1.7849239832297545,
-      "RIGHT": -40.951
-    },
-    "[false, false, true, true, false, false, false, true, false, true, false]": {
-      "UP": 8.366196348107943,
-      "LEFT": 27.91661058870332,
-      "DOWN": 7.608844947872515,
-      "RIGHT": -52.17031
-    },
-    "[false, false, false, false, false, true, false, true, false, true, false]": {
-      "UP": 27.85245100636244,
-      "LEFT": 14.658580446931282,
-      "DOWN": 10.288414389411825,
-      "RIGHT": 14.167912118443867
-    },
-    "[false, false, false, false, false, true, false, true, false, false, false]": {
-      "UP": 33.247769031267026,
-      "LEFT": 4.477054018999937,
-      "DOWN": 3.969713638260749,
-      "RIGHT": 5.946117696615209
-    },
-    "[false, false, false, false, false, true, false, true, false, false, true]": {
-      "UP": 26.86791061640773,
-      "LEFT": 5.9776533407914245,
-      "DOWN": 6.48073870813559,
-      "RIGHT": 5.214410794677364
-    },
-    "[true, false, false, true, false, false, false, false, false, false, true]": {
+    "[true, false, false, false, true, false, false, true, false, false, false]": {
       "UP": -19.0,
-      "LEFT": 1.1279272634091841,
-      "DOWN": -34.39,
-      "RIGHT": 29.058145641937163
-    },
-    "[false, false, false, true, false, false, false, false, false, true, false]": {
-      "UP": 14.299803776212347,
-      "LEFT": 31.76890992403152,
-      "DOWN": 14.152741831188496,
-      "RIGHT": 7.392370249999744
-    },
-    "[false, false, false, false, false, true, false, false, false, true, false]": {
-      "UP": 18.693359403267387,
-      "LEFT": 29.660124883371367,
-      "DOWN": 18.143254859774682,
-      "RIGHT": 33.32538837046109
-    },
-    "[false, false, false, false, true, false, false, true, false, true, false]": {
-      "UP": 2.735811417174816,
-      "LEFT": 26.201374098058594,
-      "DOWN": 8.150701694802452,
-      "RIGHT": 6.633831143052764
-    },
-    "[false, false, false, false, false, false, true, true, false, false, true]": {
-      "UP": 27.15063375609943,
-      "LEFT": 18.006682992260423,
-      "DOWN": 11.664910803120403,
-      "RIGHT": 19.777227800531108
-    },
-    "[false, false, false, false, true, false, false, true, false, false, true]": {
-      "UP": 4.116454456774991,
-      "LEFT": 6.580058632936476,
-      "DOWN": 5.816571240486262,
-      "RIGHT": 26.278852643936688
-    },
-    "[false, false, false, false, false, false, true, true, false, false, false]": {
-      "UP": 34.72907024218388,
-      "LEFT": 10.604252607057976,
-      "DOWN": 1.6677318457021286,
-      "RIGHT": 11.641990354038342
-    },
-    "[false, false, false, true, false, false, false, true, false, false, false]": {
-      "UP": 35.08617664625456,
-      "LEFT": 16.225084076897954,
-      "DOWN": 27.910635241701215,
-      "RIGHT": 15.837125279719473
-    },
-    "[false, false, false, false, false, true, false, false, true, false, true]": {
-      "UP": 5.698171563443066,
-      "LEFT": 6.043967516798968,
-      "DOWN": 23.884076288798013,
-      "RIGHT": 9.614009832830446
-    },
-    "[false, false, false, false, true, false, false, false, false, false, true]": {
-      "UP": 10.824792870907249,
-      "LEFT": 6.966180528558384,
-      "DOWN": 12.22471137883731,
-      "RIGHT": 33.34644032982251
-    },
-    "[false, true, false, true, false, false, false, true, false, false, false]": {
-      "UP": 28.06212501058554,
-      "LEFT": -19.0,
-      "DOWN": 3.963169402986012,
-      "RIGHT": 1.8864596185080516
-    },
-    "[false, false, true, false, true, false, false, true, false, true, false]": {
-      "UP": 0.4427842969035239,
-      "LEFT": -19.0,
-      "DOWN": 0.41920491183053465,
-      "RIGHT": 19.569483897055743
+      "LEFT": 4.041698013648003,
+      "DOWN": -19.0,
+      "RIGHT": -0.07826473080046861
     },
     "[false, true, false, false, false, true, false, true, false, false, true]": {
-      "UP": 25.211562657380696,
-      "LEFT": 1.846372287271826,
-      "DOWN": -56.953279,
-      "RIGHT": 2.053078065371192
-    },
-    "[false, false, false, false, false, false, true, false, true, true, false]": {
-      "UP": 5.999365863366146,
-      "LEFT": 5.780608523126711,
-      "DOWN": 25.04209006311029,
-      "RIGHT": 8.428285754760234
-    },
-    "[false, true, false, true, false, false, false, true, false, false, true]": {
-      "UP": 28.323644543119954,
-      "LEFT": -65.41822964959167,
-      "DOWN": 12.858550217204975,
-      "RIGHT": 14.99245272362192
-    },
-    "[true, false, false, false, true, false, false, true, false, false, true]": {
-      "UP": -19.0,
-      "LEFT": 1.0997394472839879,
-      "DOWN": -52.17031,
-      "RIGHT": 24.186634364815752
-    },
-    "[false, false, false, true, false, false, false, false, true, false, true]": {
-      "UP": 5.512458404016759,
-      "LEFT": 1.44598262148076,
-      "DOWN": 5.797002745297686,
-      "RIGHT": 22.316347472655007
-    },
-    "[false, false, false, false, false, true, false, false, true, true, false]": {
-      "UP": 10.228136356652128,
-      "LEFT": 17.745908889192318,
-      "DOWN": 27.093435144094528,
-      "RIGHT": 15.679818754553137
-    },
-    "[false, false, false, false, true, false, false, false, true, true, false]": {
-      "UP": 15.835373112927295,
-      "LEFT": 27.140276693236476,
-      "DOWN": 16.463255400537037,
-      "RIGHT": 14.224407233837887
-    },
-    "[false, false, false, false, false, false, true, false, true, false, true]": {
-      "UP": 8.483008452445276,
-      "LEFT": 12.186999275455882,
-      "DOWN": 27.103590164743004,
-      "RIGHT": 13.029606809884845
-    },
-    "[false, false, false, false, false, false, true, false, true, false, false]": {
-      "UP": 2.6538129233728336,
-      "LEFT": 4.297174303045328,
-      "DOWN": 31.57715327293413,
-      "RIGHT": 3.7375219124352554
-    },
-    "[false, false, false, false, true, false, false, false, true, false, false]": {
-      "UP": 33.16009070648372,
-      "LEFT": 18.807248312938782,
-      "DOWN": 27.99423911793474,
-      "RIGHT": 14.649014380243305
-    },
-    "[false, false, false, false, true, false, false, false, true, false, true]": {
-      "UP": 21.478213770105434,
-      "LEFT": 17.476792379509465,
-      "DOWN": 28.215836954788347,
-      "RIGHT": 20.738263527197915
-    },
-    "[false, false, false, true, false, false, false, false, true, false, false]": {
-      "UP": 0.6094973679020842,
-      "LEFT": 18.793074324176178,
-      "DOWN": 1.0185627834539337,
-      "RIGHT": 2.2316281057976157
-    },
-    "[true, false, false, true, false, false, false, false, true, false, true]": {
-      "UP": -65.13215599,
-      "LEFT": -0.11310602835361383,
-      "DOWN": -27.1,
-      "RIGHT": 23.00891627472367
-    },
-    "[false, false, true, false, false, true, false, false, true, false, true]": {
-      "UP": -33.738975462424285,
-      "LEFT": 3.5127739078467766,
-      "DOWN": 26.464054970593505,
-      "RIGHT": 3.352082964387729
-    },
-    "[false, false, true, false, false, true, false, false, true, true, false]": {
-      "UP": -78.7959101833973,
-      "LEFT": 18.17063668356653,
-      "DOWN": 9.922118378227971,
-      "RIGHT": 26.980933846147106
-    },
-    "[false, false, false, false, false, true, false, false, true, false, false]": {
-      "UP": 1.9569112620191584,
-      "LEFT": 2.8628154038850857,
-      "DOWN": 33.549120824300324,
-      "RIGHT": 8.4823826313821
-    },
-    "[true, false, false, false, false, true, false, true, false, false, true]": {
-      "UP": 24.418032469495266,
-      "LEFT": -61.2579511,
-      "DOWN": 4.0157112068656975,
-      "RIGHT": -34.39
-    },
-    "[true, false, false, false, false, true, false, false, true, false, false]": {
-      "UP": -0.04228106018286143,
-      "LEFT": -27.1,
-      "DOWN": 27.84934554267408,
-      "RIGHT": -34.39
-    },
-    "[false, true, false, true, false, false, false, false, true, false, false]": {
-      "UP": -0.06,
-      "LEFT": -19.0,
-      "DOWN": -0.06,
-      "RIGHT": 11.03910628463511
+      "UP": 20.77864715480405,
+      "LEFT": 0.8261701995527934,
+      "DOWN": -55.38848050000001,
+      "RIGHT": -0.03135670346210298
     },
     "[false, false, false, true, false, false, false, true, false, false, true]": {
-      "UP": 17.8434935071418,
-      "LEFT": 12.976068369092747,
-      "DOWN": 20.184158870343648,
-      "RIGHT": 27.52010060788124
+      "UP": 13.082875027228463,
+      "LEFT": 8.802126439276474,
+      "DOWN": 14.714221164840605,
+      "RIGHT": 24.60505333199425
     },
-    "[true, false, false, false, false, false, true, false, true, false, false]": {
-      "UP": 0.2972186844990012,
-      "LEFT": -19.0,
-      "DOWN": 25.961993309515872,
+    "[false, false, false, false, false, true, false, true, false, false, true]": {
+      "UP": 21.611266625866495,
+      "LEFT": 8.123529940787815,
+      "DOWN": 8.549419438957257,
+      "RIGHT": 4.070462997439977
+    },
+    "[true, false, false, false, true, false, false, true, false, false, true]": {
+      "UP": -46.8559,
+      "LEFT": 2.003096193382375,
+      "DOWN": -68.618940391,
+      "RIGHT": 19.61625260887059
+    },
+    "[false, true, false, false, false, true, false, true, false, true, false]": {
+      "UP": 23.365458549400245,
+      "LEFT": 3.4673674964224213,
+      "DOWN": -56.953279,
+      "RIGHT": 2.0096178132998075
+    },
+    "[false, false, false, false, false, false, true, false, true, false, false]": {
+      "UP": 8.584485705006648,
+      "LEFT": 10.977962401992144,
+      "DOWN": 26.757122334801753,
+      "RIGHT": 5.236091864190839
+    },
+    "[true, false, false, false, false, false, true, false, true, true, false]": {
+      "UP": 1.392010805839091,
+      "LEFT": -46.8559,
+      "DOWN": 22.86153385111514,
       "RIGHT": -52.17031
     },
+    "[false, false, false, true, false, false, false, true, false, false, false]": {
+      "UP": 26.97780258911537,
+      "LEFT": 17.71479332873649,
+      "DOWN": 30.79046668498325,
+      "RIGHT": 16.58392766115489
+    },
+    "[false, false, false, false, false, false, true, true, false, false, false]": {
+      "UP": 30.62107889468946,
+      "LEFT": 12.809471825495079,
+      "DOWN": 4.167245314737101,
+      "RIGHT": 10.7369966752678
+    },
+    "[false, false, false, false, false, false, true, true, false, true, false]": {
+      "UP": 20.784582094839465,
+      "LEFT": 5.617194961377337,
+      "DOWN": 6.16329020676831,
+      "RIGHT": 9.683553992414781
+    },
+    "[false, false, false, true, false, false, false, true, false, true, false]": {
+      "UP": 18.383871003469807,
+      "LEFT": 20.383256087736058,
+      "DOWN": 26.750766137495855,
+      "RIGHT": 12.614694464694532
+    },
+    "[false, false, false, false, false, true, false, true, false, true, false]": {
+      "UP": 15.865959746937985,
+      "LEFT": 27.143968568430697,
+      "DOWN": 5.586105808147663,
+      "RIGHT": 16.20998219979318
+    },
+    "[false, false, false, false, false, true, false, true, false, false, false]": {
+      "UP": 30.0257538614369,
+      "LEFT": 8.676000697381172,
+      "DOWN": 4.0588155990929415,
+      "RIGHT": 6.4866005764488985
+    },
+    "[false, false, false, false, true, false, false, true, false, false, true]": {
+      "UP": 2.3797444533578984,
+      "LEFT": 3.762275236689432,
+      "DOWN": 5.632081389613382,
+      "RIGHT": 24.844244564755737
+    },
+    "[true, false, false, false, false, true, false, true, false, false, true]": {
+      "UP": 1.3668963725532486,
+      "LEFT": -19.0,
+      "DOWN": 15.803270512521701,
+      "RIGHT": -46.8559
+    },
+    "[false, false, true, false, true, false, false, true, false, false, true]": {
+      "UP": 4.478351823071823,
+      "LEFT": -40.951,
+      "DOWN": 2.483639476475523,
+      "RIGHT": 20.54300803426466
+    },
+    "[true, false, true, false, true, false, false, true, false, false, true]": {
+      "UP": -27.1,
+      "LEFT": -19.0,
+      "DOWN": -27.1,
+      "RIGHT": 15.030319117145265
+    },
+    "[false, false, true, false, false, false, true, true, false, false, true]": {
+      "UP": 13.574234490764937,
+      "LEFT": 16.591056060672006,
+      "DOWN": -77.51748598719644,
+      "RIGHT": 23.243407656132327
+    },
+    "[false, false, false, true, false, false, false, false, true, false, true]": {
+      "UP": 6.031151951625182,
+      "LEFT": 8.511302117501788,
+      "DOWN": 9.682402045991154,
+      "RIGHT": 22.474229841182247
+    },
+    "[false, false, false, false, false, true, false, false, true, false, true]": {
+      "UP": 3.9855637083672075,
+      "LEFT": 6.964346469478243,
+      "DOWN": 22.26819564690531,
+      "RIGHT": 6.134867447381162
+    },
+    "[true, false, false, true, false, false, false, false, true, false, true]": {
+      "UP": -27.1,
+      "LEFT": 12.536619953213838,
+      "DOWN": -56.953279,
+      "RIGHT": 1.3608414760925331
+    },
+    "[false, false, true, false, false, true, false, false, true, true, false]": {
+      "UP": -54.64433281040281,
+      "LEFT": 6.43263248715461,
+      "DOWN": 24.28838945167897,
+      "RIGHT": 5.515064862344862
+    },
+    "[false, false, false, false, true, false, false, false, true, false, true]": {
+      "UP": 23.978174480976485,
+      "LEFT": 16.112700557203677,
+      "DOWN": 16.259701262704205,
+      "RIGHT": 14.60636096106227
+    },
+    "[false, false, false, false, true, false, false, false, false, false, true]": {
+      "UP": 10.861798311770269,
+      "LEFT": 4.528044472550638,
+      "DOWN": 10.249763785482632,
+      "RIGHT": 28.286776816467093
+    },
+    "[false, false, false, false, false, false, true, false, true, true, false]": {
+      "UP": 6.495343814888895,
+      "LEFT": 7.142462393166287,
+      "DOWN": 22.695867947825143,
+      "RIGHT": 2.7877673048942126
+    },
+    "[false, false, false, true, false, false, false, false, true, true, false]": {
+      "UP": 10.129961516984459,
+      "LEFT": 22.2285656323001,
+      "DOWN": 3.684763461272368,
+      "RIGHT": 5.847278949980872
+    },
+    "[false, false, true, true, false, false, false, false, true, true, false]": {
+      "UP": 0.9898941162314524,
+      "LEFT": 21.449484168002154,
+      "DOWN": 1.5074893784226702,
+      "RIGHT": -38.804500000000004
+    },
+    "[true, false, true, true, false, false, false, false, true, true, false]": {
+      "UP": -34.39,
+      "LEFT": 18.458316970630868,
+      "DOWN": -27.1,
+      "RIGHT": -19.0
+    },
+    "[false, false, false, false, true, false, false, true, false, true, false]": {
+      "UP": 6.239732861194144,
+      "LEFT": 8.02372436564726,
+      "DOWN": 0.79688526047483,
+      "RIGHT": 18.280283156221753
+    },
     "[false, false, false, false, true, false, false, false, false, true, false]": {
-      "UP": 7.35420078942107,
-      "LEFT": 33.806484573387294,
-      "DOWN": 7.2743712347875285,
-      "RIGHT": 2.1923432275056984
-    },
-    "[false, false, true, false, false, false, true, false, true, false, true]": {
-      "UP": 4.158197656570966,
-      "LEFT": 1.4472640091272808,
-      "DOWN": -9.926039796497031,
-      "RIGHT": 20.84780805840362
-    },
-    "[false, false, true, false, true, false, false, false, true, false, true]": {
-      "UP": 10.733613525092707,
-      "LEFT": -67.1728886800853,
-      "DOWN": 27.082328573313287,
-      "RIGHT": 14.994344203939955
-    },
-    "[false, false, true, true, false, false, false, false, true, false, true]": {
-      "UP": 17.7871367680206,
-      "LEFT": -0.049306705,
-      "DOWN": -0.06,
-      "RIGHT": -18.877502939066225
-    },
-    "[false, false, false, false, false, true, false, false, false, false, true]": {
-      "UP": 1.660956287194499,
-      "LEFT": 0.39260718340097517,
-      "DOWN": 21.714473047265006,
-      "RIGHT": 2.794716279754657
-    },
-    "[false, false, true, false, false, false, true, true, false, true, false]": {
-      "UP": 25.49596471754843,
-      "LEFT": 1.9032958932020787,
-      "DOWN": -18.087157026407134,
-      "RIGHT": 3.1650763096994488
-    },
-    "[false, true, false, false, false, false, true, false, true, true, false]": {
-      "UP": -27.132572738721365,
-      "LEFT": 0.24463290016270722,
-      "DOWN": 22.16228494260847,
-      "RIGHT": 0.0
-    },
-    "[false, false, true, false, true, false, false, false, false, true, false]": {
-      "UP": 16.373580327147376,
-      "LEFT": -18.796313883849038,
-      "DOWN": -0.05919826097478212,
-      "RIGHT": -0.118979805
-    },
-    "[false, false, false, false, false, false, true, false, false, true, false]": {
-      "UP": 2.2946881902811125,
-      "LEFT": 1.5343703809675513,
-      "DOWN": 19.595780593320786,
-      "RIGHT": 0.01804370395506886
-    },
-    "[false, false, true, true, false, false, false, false, false, true, false]": {
-      "UP": 4.270871766546255,
-      "LEFT": 31.8377838522517,
-      "DOWN": 4.541126449509925,
-      "RIGHT": -34.39
+      "UP": 6.980564870251859,
+      "LEFT": 29.918149996363,
+      "DOWN": 8.75718778285914,
+      "RIGHT": 5.24259869997929
     },
     "[true, false, false, false, true, false, false, true, false, true, false]": {
       "UP": -27.1,
-      "LEFT": 20.614033747363912,
-      "DOWN": -52.17031,
-      "RIGHT": 3.020159040529217
+      "LEFT": 17.842707214653714,
+      "DOWN": -71.7570463519,
+      "RIGHT": 1.8578508164863667
     },
-    "[false, false, true, false, false, false, true, false, false, false, true]": {
-      "UP": 6.179138850126779,
-      "LEFT": 30.875480911159766,
-      "DOWN": -66.73031549499206,
-      "RIGHT": 10.536230512178534
-    },
-    "[true, false, false, false, false, false, true, false, false, true, false]": {
-      "UP": 14.323834645003938,
-      "LEFT": -19.0,
-      "DOWN": 0.6855635226278058,
-      "RIGHT": -19.0
-    },
-    "[false, false, true, false, true, false, false, true, false, false, true]": {
-      "UP": 1.326374341490855,
-      "LEFT": -34.39,
-      "DOWN": 1.841316571224887,
-      "RIGHT": 25.08092629367419
-    },
-    "[true, false, true, false, true, false, false, true, false, false, true]": {
-      "UP": 0.0,
-      "LEFT": -27.1,
-      "DOWN": -19.0,
-      "RIGHT": 21.018701698838093
-    },
-    "[false, false, true, false, false, false, true, true, false, false, true]": {
-      "UP": 26.96350666599696,
-      "LEFT": 5.085866690762609,
-      "DOWN": -61.2579511,
-      "RIGHT": 1.8591718105012203
-    },
-    "[true, false, false, false, false, true, false, false, true, false, true]": {
-      "UP": 1.83098857475473,
-      "LEFT": -61.2579511,
-      "DOWN": 24.852231655571433,
+    "[true, false, false, false, false, false, true, true, false, true, false]": {
+      "UP": 12.368713088441996,
+      "LEFT": -56.953279,
+      "DOWN": 3.286851817430116,
       "RIGHT": -52.17031
     },
-    "[false, false, false, true, false, false, false, false, false, false, true]": {
-      "UP": 7.748638428959617,
-      "LEFT": 2.7113007650985237,
-      "DOWN": 11.184061639801374,
-      "RIGHT": 32.84504574477168
-    },
-    "[true, true, false, false, false, true, false, true, false, false, true]": {
-      "UP": 22.99871906301884,
-      "LEFT": 0.0,
-      "DOWN": 0.0,
-      "RIGHT": -10.0
-    },
-    "[true, false, true, false, false, true, false, false, true, false, true]": {
-      "UP": -19.0,
-      "LEFT": -10.0,
-      "DOWN": 21.26247272289664,
-      "RIGHT": 0.0
-    },
-    "[false, true, false, false, true, false, false, false, true, false, false]": {
-      "UP": 7.17599617144153,
-      "LEFT": 6.330735193654684,
-      "DOWN": 30.962557890165524,
-      "RIGHT": -40.951
-    },
-    "[false, false, true, true, false, false, false, false, true, true, false]": {
-      "UP": 0.561382033085361,
-      "LEFT": 22.985683986366777,
-      "DOWN": 0.4406405335950839,
-      "RIGHT": -46.8559
-    },
-    "[true, false, false, true, false, false, false, false, false, true, false]": {
-      "UP": -61.2579511,
-      "LEFT": 32.78954011787037,
-      "DOWN": -52.17031,
-      "RIGHT": -0.4766143669504691
-    },
-    "[false, true, false, false, false, false, true, false, false, true, false]": {
-      "UP": -10.0,
-      "LEFT": 0.060777961407644826,
-      "DOWN": 14.927288180575632,
-      "RIGHT": -0.12563162379801635
-    },
-    "[true, false, false, false, false, false, true, false, true, true, false]": {
-      "UP": 0.3183380161833726,
-      "LEFT": -34.39,
-      "DOWN": 24.3904431337529,
-      "RIGHT": -27.1
-    },
-    "[false, false, false, false, false, false, true, false, false, false, true]": {
-      "UP": 17.78052667741801,
-      "LEFT": 31.321606598554236,
-      "DOWN": 20.76684704292758,
-      "RIGHT": 29.67666562730719
-    },
-    "[false, false, true, true, false, false, false, true, false, false, false]": {
-      "UP": 8.796050544360902,
-      "LEFT": 1.2231074203326573,
-      "DOWN": 32.033813429323736,
-      "RIGHT": -65.13543987148695
-    },
-    "[true, false, false, true, false, false, false, false, true, false, false]": {
-      "UP": -10.0,
-      "LEFT": 7.986452130847741,
-      "DOWN": -10.0,
-      "RIGHT": 0.0
-    },
-    "[false, true, false, false, true, false, false, false, true, false, true]": {
-      "UP": 3.421123331774287,
-      "LEFT": 23.321028552097985,
-      "DOWN": 0.33053737158766094,
-      "RIGHT": -8.048714857677425
-    },
-    "[true, false, false, false, false, true, false, false, false, false, true]": {
-      "UP": 17.685725077009607,
-      "LEFT": -27.1,
-      "DOWN": -0.09979641050324117,
-      "RIGHT": -27.1
-    },
-    "[false, false, true, false, false, true, false, false, true, false, false]": {
-      "UP": -56.953279,
-      "LEFT": 10.735051695155343,
-      "DOWN": 31.970960073173437,
-      "RIGHT": 10.179618805589286
-    },
-    "[true, false, true, false, false, false, true, true, false, false, true]": {
-      "UP": 19.974385614684632,
-      "LEFT": -9.482109068005144,
-      "DOWN": -27.1,
+    "[false, false, true, true, false, false, false, false, false, true, false]": {
+      "UP": -0.1361499479670311,
+      "LEFT": 28.351211622762683,
+      "DOWN": 0.38491173716276716,
       "RIGHT": -19.0
     },
-    "[false, true, false, false, false, false, true, false, true, false, true]": {
-      "UP": -45.55114089787135,
-      "LEFT": 2.6403437261568343,
-      "DOWN": 25.68071648241703,
-      "RIGHT": 3.6896171397208803
-    },
-    "[false, true, false, false, false, true, false, false, true, false, false]": {
-      "UP": 0.0,
-      "LEFT": 17.107631698853506,
-      "DOWN": -7.298353383544742,
-      "RIGHT": -0.03515536571690255
-    },
-    "[true, false, false, false, true, false, false, true, false, false, false]": {
-      "UP": -10.0,
-      "LEFT": 15.575251913266001,
-      "DOWN": -19.0,
-      "RIGHT": 1.1051644276539312
-    },
-    "[false, true, false, false, false, false, true, false, true, false, false]": {
-      "UP": -34.39,
-      "LEFT": 0.3512858208932459,
-      "DOWN": 28.96380643802712,
-      "RIGHT": 0.13010635387592026
-    },
-    "[false, false, true, false, false, true, false, false, false, true, false]": {
-      "UP": -68.29614414501033,
-      "LEFT": 11.071332155273842,
-      "DOWN": 13.02714230767362,
-      "RIGHT": 34.08866973229977
-    },
-    "[false, false, true, false, false, false, true, true, false, false, false]": {
-      "UP": 29.73233115634366,
-      "LEFT": 2.6858353132766695,
-      "DOWN": -34.39,
-      "RIGHT": 1.8892767719416341
-    },
-    "[false, true, false, false, true, false, false, true, false, true, false]": {
-      "UP": 4.101614330102984,
-      "LEFT": 19.01082534168696,
-      "DOWN": 1.7259376533614867,
-      "RIGHT": -17.16
-    },
-    "[true, true, false, false, true, false, false, true, false, true, false]": {
-      "UP": -10.0,
-      "LEFT": 16.737514480125107,
-      "DOWN": -19.0,
-      "RIGHT": 0.0
-    },
-    "[false, false, true, false, false, false, true, false, false, true, false]": {
-      "UP": 14.075507822765518,
-      "LEFT": 0.08339993111002587,
-      "DOWN": -10.0,
-      "RIGHT": -0.06
-    },
-    "[false, false, true, false, true, false, false, false, false, false, true]": {
-      "UP": 4.994116557261643,
-      "LEFT": -44.040794394760766,
-      "DOWN": 6.962303919149715,
-      "RIGHT": 31.13722772607859
-    },
-    "[true, false, false, false, true, false, false, false, false, true, false]": {
-      "UP": -46.8559,
-      "LEFT": 26.127169092752087,
-      "DOWN": -68.618940391,
-      "RIGHT": 0.2194192609778222
-    },
-    "[true, false, true, true, false, false, false, false, true, true, false]": {
+    "[true, false, true, true, false, false, false, false, false, true, false]": {
       "UP": -19.0,
-      "LEFT": 22.9479995381796,
-      "DOWN": -27.1,
-      "RIGHT": -10.0
+      "LEFT": 19.603388694112986,
+      "DOWN": -19.0,
+      "RIGHT": -19.0
     },
     "[true, false, false, false, false, true, false, true, false, false, false]": {
-      "UP": 26.980673438565045,
-      "LEFT": -19.0,
-      "DOWN": -0.7814299734765415,
-      "RIGHT": -27.1
+      "UP": 28.081201901798437,
+      "LEFT": -27.1,
+      "DOWN": 0.12397262349280512,
+      "RIGHT": -19.0
     },
     "[false, false, true, false, true, false, false, true, false, false, false]": {
-      "UP": 0.0463747000047226,
-      "LEFT": -10.0,
-      "DOWN": -0.06,
-      "RIGHT": 13.239947603163385
+      "UP": -0.048246518250754884,
+      "LEFT": -18.154,
+      "DOWN": -0.033941209724647634,
+      "RIGHT": 11.92867581184424
     },
-    "[false, true, false, false, false, true, false, true, false, false, false]": {
-      "UP": 33.30903629800245,
-      "LEFT": 0.0,
-      "DOWN": -27.14374,
-      "RIGHT": 2.516018090680337
+    "[false, false, false, false, false, false, true, true, false, false, true]": {
+      "UP": 16.045224836335755,
+      "LEFT": 21.15918744375803,
+      "DOWN": 16.756453933947075,
+      "RIGHT": 26.204904073686414
+    },
+    "[true, false, false, false, false, false, true, true, false, false, false]": {
+      "UP": 24.880995490254136,
+      "LEFT": -40.951,
+      "DOWN": 0.021250081680462884,
+      "RIGHT": -61.2579511
+    },
+    "[false, false, true, true, false, false, false, true, false, false, false]": {
+      "UP": 29.015838926751172,
+      "LEFT": 7.210322312208258,
+      "DOWN": 14.265215927662622,
+      "RIGHT": -34.39
+    },
+    "[false, false, false, true, false, false, false, false, false, false, true]": {
+      "UP": 3.4384950842597837,
+      "LEFT": 5.061088242063051,
+      "DOWN": 7.406436850497947,
+      "RIGHT": 26.464236396160487
+    },
+    "[false, false, false, false, false, false, true, false, true, false, true]": {
+      "UP": 11.357184140194812,
+      "LEFT": 23.44663456519437,
+      "DOWN": 17.488496621150897,
+      "RIGHT": 19.807933373866966
+    },
+    "[false, false, false, false, true, false, false, false, true, false, false]": {
+      "UP": 30.69904609841545,
+      "LEFT": 10.265648709446847,
+      "DOWN": 22.895979761678007,
+      "RIGHT": 13.397308794314474
+    },
+    "[false, false, false, false, false, true, false, false, true, false, false]": {
+      "UP": 0.8525092201587998,
+      "LEFT": 3.6848220663025213,
+      "DOWN": 26.576405950267596,
+      "RIGHT": 0.8632108471180316
+    },
+    "[true, false, false, false, false, true, false, false, true, false, true]": {
+      "UP": 3.702751669443628,
+      "LEFT": -34.39,
+      "DOWN": 22.33571156314445,
+      "RIGHT": -46.8559
+    },
+    "[false, false, true, false, false, false, true, true, false, false, false]": {
+      "UP": 29.49962086527997,
+      "LEFT": 5.6200001482583115,
+      "DOWN": -76.51735959957442,
+      "RIGHT": 1.2607985621197593
+    },
+    "[false, false, false, true, false, false, false, false, false, true, false]": {
+      "UP": 4.977037098833708,
+      "LEFT": 29.52615639576956,
+      "DOWN": 11.02658583100366,
+      "RIGHT": 3.7652965779183765
+    },
+    "[false, false, false, false, false, false, true, false, false, true, false]": {
+      "UP": 17.177365850473077,
+      "LEFT": -0.0762959180576464,
+      "DOWN": -0.036432471617534545,
+      "RIGHT": -0.22280904871746396
+    },
+    "[false, false, false, false, false, true, false, false, false, true, false]": {
+      "UP": 18.50185111168251,
+      "LEFT": 25.78652855640746,
+      "DOWN": 13.095123555529083,
+      "RIGHT": 29.47223151101768
+    },
+    "[true, false, false, true, false, false, false, false, true, true, false]": {
+      "UP": -27.1,
+      "LEFT": 20.609591009464644,
+      "DOWN": -19.0,
+      "RIGHT": -0.07998644291803052
+    },
+    "[false, true, false, false, false, false, true, false, true, true, false]": {
+      "UP": -40.951,
+      "LEFT": 3.169905640557256,
+      "DOWN": 16.60105387363615,
+      "RIGHT": 2.333087850681634
+    },
+    "[false, true, false, false, false, false, true, false, true, false, false]": {
+      "UP": -19.0,
+      "LEFT": -0.1094489395,
+      "DOWN": 22.738010626090894,
+      "RIGHT": 1.7578266309430022
+    },
+    "[true, false, false, false, true, false, false, false, false, true, false]": {
+      "UP": -56.953279,
+      "LEFT": 27.93000359229126,
+      "DOWN": -34.39,
+      "RIGHT": -0.114
+    },
+    "[true, false, false, true, false, false, false, false, true, false, false]": {
+      "UP": -19.0,
+      "LEFT": 1.8027711460226894,
+      "DOWN": -10.0,
+      "RIGHT": -0.6573303448521437
     },
     "[false, true, false, false, true, false, false, true, false, false, false]": {
-      "UP": 0.0,
-      "LEFT": 15.37599632657,
+      "UP": -0.06,
+      "LEFT": 10.511779107215734,
       "DOWN": 0.0,
-      "RIGHT": -0.06
+      "RIGHT": -10.0
     },
-    "[true, true, false, false, false, false, true, true, false, true, false]": {
-      "UP": -9.964000000000002,
-      "LEFT": -19.0,
-      "DOWN": 15.925264977470594,
-      "RIGHT": 0.0
-    },
-    "[false, true, true, true, false, false, false, true, false, true, false]": {
-      "UP": 0.0,
-      "LEFT": -10.0,
-      "DOWN": 18.881955919419436,
-      "RIGHT": 0.0
-    },
-    "[true, false, true, true, false, false, false, false, false, true, false]": {
-      "UP": -27.057735119439926,
-      "LEFT": 28.719381460553183,
-      "DOWN": -10.0,
-      "RIGHT": -27.1
-    },
-    "[false, true, false, false, false, true, false, true, false, true, false]": {
-      "UP": 27.85997567485966,
-      "LEFT": 6.091712988951755,
-      "DOWN": -41.42318300391165,
-      "RIGHT": 6.162570112900642
-    },
-    "[false, true, false, true, false, false, false, false, false, false, true]": {
-      "UP": 5.004381775308868,
-      "LEFT": -52.17031,
-      "DOWN": 4.928119260677329,
-      "RIGHT": 31.96847903179545
-    },
-    "[true, false, false, false, true, false, false, false, false, false, true]": {
-      "UP": -61.2579511,
-      "LEFT": 3.5372438032202624,
-      "DOWN": -61.2579511,
-      "RIGHT": 29.92051523742639
-    },
-    "[true, true, false, true, false, false, false, false, false, false, true]": {
-      "UP": -27.1,
-      "LEFT": -10.0,
-      "DOWN": -34.39,
-      "RIGHT": 28.98738187556334
-    },
-    "[false, true, false, false, false, false, true, true, false, false, true]": {
-      "UP": -17.24924398879996,
-      "LEFT": 0.0,
-      "DOWN": 1.9015405742588547,
-      "RIGHT": 24.78750076364665
-    },
-    "[false, true, false, true, false, false, false, false, false, true, false]": {
-      "UP": 19.626923124715873,
-      "LEFT": -6.971477134240539,
-      "DOWN": -0.06,
-      "RIGHT": 0.13916304742783017
-    },
-    "[true, true, false, true, false, false, false, false, true, true, false]": {
+    "[true, true, false, false, true, false, false, true, false, false, false]": {
       "UP": -10.0,
-      "LEFT": -10.0,
+      "LEFT": 3.134032127790772,
       "DOWN": -10.0,
-      "RIGHT": 16.337212931103664
-    },
-    "[true, true, false, false, false, false, true, false, true, true, false]": {
-      "UP": -27.1,
-      "LEFT": 0.0,
-      "DOWN": 16.18473613981797,
       "RIGHT": -19.0
     },
     "[false, true, false, true, false, false, false, false, true, false, true]": {
-      "UP": 0.9186079350807701,
-      "LEFT": -19.041409828011478,
-      "DOWN": 1.3848872787095068,
-      "RIGHT": 20.815803876190834
+      "UP": 3.4530271918107402,
+      "LEFT": -27.1,
+      "DOWN": 2.200774617112345,
+      "RIGHT": 23.63604229938498
     },
-    "[true, true, false, true, false, false, false, false, true, false, true]": {
-      "UP": -10.0,
+    "[false, true, false, true, false, false, false, true, false, false, true]": {
+      "UP": 3.8218667133002757,
       "LEFT": -10.0,
-      "DOWN": -10.0,
-      "RIGHT": 12.095005963331298
+      "DOWN": 4.245736664979979,
+      "RIGHT": 25.189672050195444
     },
-    "[false, true, true, false, false, false, true, false, true, false, true]": {
-      "UP": 0.0,
+    "[false, true, false, true, false, false, false, false, false, false, true]": {
+      "UP": 0.10096898318586314,
+      "LEFT": -19.0,
+      "DOWN": -0.12084633453488249,
+      "RIGHT": 26.60243135403947
+    },
+    "[true, true, false, false, false, true, false, true, false, false, true]": {
+      "UP": 17.80782350752286,
       "LEFT": 0.0,
-      "DOWN": -27.05412748457085,
-      "RIGHT": 15.175787971808052
+      "DOWN": 0.0,
+      "RIGHT": 0.0
     },
-    "[false, true, false, false, false, true, false, false, false, false, true]": {
-      "UP": 12.64191974737735,
-      "LEFT": -0.062390700745298136,
+    "[false, false, false, false, false, false, true, false, false, false, true]": {
+      "UP": 16.33407179147289,
+      "LEFT": 30.776629219937416,
+      "DOWN": 13.050535395829815,
+      "RIGHT": 21.92432011287224
+    },
+    "[false, false, false, false, false, true, false, false, true, true, false]": {
+      "UP": 9.029361930683693,
+      "LEFT": 15.15788662823546,
+      "DOWN": 24.885374355241076,
+      "RIGHT": 14.130561472040247
+    },
+    "[false, false, false, false, true, false, false, false, true, true, false]": {
+      "UP": 25.440296105363316,
+      "LEFT": 20.384879707699486,
+      "DOWN": 19.2733985831449,
+      "RIGHT": 14.233636606257832
+    },
+    "[false, false, true, false, false, false, true, false, false, true, false]": {
+      "UP": -0.033197461696706364,
+      "LEFT": 5.541701301563157,
       "DOWN": -10.0,
       "RIGHT": 0.0
     },
-    "[false, false, true, true, false, false, false, false, true, false, false]": {
-      "UP": -0.06,
-      "LEFT": 12.829307860574788,
-      "DOWN": -0.06,
+    "[false, false, true, false, false, false, true, false, false, false, true]": {
+      "UP": 20.800287103741315,
+      "LEFT": 7.077582744580064,
+      "DOWN": -40.951,
+      "RIGHT": 0.8688082543998922
+    },
+    "[true, false, false, false, true, false, false, false, false, false, true]": {
+      "UP": -46.8559,
+      "LEFT": 3.0321772579598747,
+      "DOWN": 0.0,
+      "RIGHT": 19.91648538543313
+    },
+    "[false, true, false, false, false, false, true, false, true, false, true]": {
+      "UP": -9.031840985523386,
+      "LEFT": 0.3029644782835705,
+      "DOWN": 21.420240821768136,
+      "RIGHT": 2.3146225992048937
+    },
+    "[false, false, false, true, false, false, false, false, true, false, false]": {
+      "UP": 1.2749011068633844,
+      "LEFT": 1.3187557345813299,
+      "DOWN": 1.029282481714879,
+      "RIGHT": 18.038913238610533
+    },
+    "[false, false, true, false, false, true, false, false, true, false, false]": {
+      "UP": -19.0,
+      "LEFT": 1.2114834672895196,
+      "DOWN": 27.28545491193973,
+      "RIGHT": -0.12472997281451134
+    },
+    "[false, false, true, false, false, true, false, false, true, false, true]": {
+      "UP": -56.953279,
+      "LEFT": 1.0941290100804522,
+      "DOWN": 20.43255877411483,
+      "RIGHT": 1.01304615571031
+    },
+    "[false, false, true, false, false, false, true, true, false, true, false]": {
+      "UP": 20.08661674813685,
+      "LEFT": -0.0491294836604725,
+      "DOWN": -27.1,
+      "RIGHT": 1.1013424295610608
+    },
+    "[true, true, false, false, true, false, false, true, false, true, false]": {
+      "UP": -10.0,
+      "LEFT": 8.304360093700648,
+      "DOWN": -19.0,
+      "RIGHT": 0.0
+    },
+    "[false, false, true, true, false, false, false, true, false, true, false]": {
+      "UP": 3.704620529779288,
+      "LEFT": 20.867697051507836,
+      "DOWN": 8.020323697347639,
+      "RIGHT": -63.83994449227429
+    },
+    "[true, false, false, false, false, true, false, false, true, false, false]": {
+      "UP": 0.45386538949066335,
+      "LEFT": -27.1,
+      "DOWN": 22.02115436631366,
+      "RIGHT": -27.1
+    },
+    "[false, false, false, false, false, true, false, false, false, false, true]": {
+      "UP": 15.59752785007863,
+      "LEFT": -0.20097477716208872,
+      "DOWN": 0.7547919337739442,
+      "RIGHT": -0.10803864129120969
+    },
+    "[true, false, true, false, false, false, true, true, false, true, false]": {
+      "UP": 12.685111543275212,
+      "LEFT": -19.0,
+      "DOWN": -10.0,
       "RIGHT": -10.0
     },
-    "[true, true, false, false, false, false, true, false, true, false, false]": {
-      "UP": -19.0,
-      "LEFT": -10.0,
-      "DOWN": 19.304512987554897,
-      "RIGHT": -19.0
+    "[false, false, true, false, false, true, false, true, false, true, false]": {
+      "UP": -9.256463385406851,
+      "LEFT": 20.829842990590713,
+      "DOWN": 0.0,
+      "RIGHT": 0.0
     },
     "[false, true, false, true, false, false, false, true, false, true, false]": {
-      "UP": 2.4083810194658275,
-      "LEFT": -18.870080178657137,
-      "DOWN": 25.60651392294878,
-      "RIGHT": 0.7971476058907906
+      "UP": 20.31300303862679,
+      "LEFT": -26.13598978036797,
+      "DOWN": 2.900116911442984,
+      "RIGHT": 2.848342083906438
     },
-    "[false, true, false, false, true, false, false, false, true, true, false]": {
-      "UP": 12.273896668319054,
-      "LEFT": 13.650193109928974,
-      "DOWN": 27.623934131606124,
-      "RIGHT": -81.44568914143859
+    "[true, false, false, true, false, false, false, false, false, false, true]": {
+      "UP": -40.951,
+      "LEFT": -0.114,
+      "DOWN": -34.39,
+      "RIGHT": 17.624040359860075
     },
     "[false, false, true, false, false, true, false, false, false, false, true]": {
       "UP": 0.0,
       "LEFT": -0.06,
-      "DOWN": 18.511514154067786,
-      "RIGHT": 1.2611895231438683
+      "DOWN": 15.327591619000778,
+      "RIGHT": -0.004411744974947995
     },
     "[true, false, true, false, false, true, false, false, false, false, true]": {
       "UP": -10.0,
       "LEFT": -10.0,
-      "DOWN": 9.864507702318518,
-      "RIGHT": -10.0
+      "DOWN": 4.073423457087346,
+      "RIGHT": 0.0
     },
-    "[false, true, false, false, false, false, true, false, false, false, true]": {
-      "UP": -56.953279,
-      "LEFT": 32.51536327830885,
-      "DOWN": 6.786226432975857,
-      "RIGHT": 5.9719458658880376
+    "[false, false, true, false, true, false, false, false, false, false, true]": {
+      "UP": 3.3889792636324856,
+      "LEFT": -46.8559,
+      "DOWN": 6.437914352647924,
+      "RIGHT": 25.675493171622335
     },
-    "[false, true, false, false, false, false, true, true, false, true, false]": {
-      "UP": -19.0,
-      "LEFT": 1.6263510392822218,
-      "DOWN": -0.006501160865761369,
-      "RIGHT": 18.73858189545591
-    },
-    "[false, false, true, false, false, true, false, true, false, true, false]": {
-      "UP": -9.947969503585595,
-      "LEFT": 15.629594978663624,
-      "DOWN": 2.353968113682498,
-      "RIGHT": 0.04000000000000001
+    "[false, true, false, false, true, false, false, false, true, true, false]": {
+      "UP": 4.948999388941644,
+      "LEFT": 24.91090972244418,
+      "DOWN": 6.874532297865533,
+      "RIGHT": -58.94526808568093
     },
     "[false, true, false, false, true, false, false, false, false, true, false]": {
-      "UP": 5.45870944407748,
-      "LEFT": 31.86075116025777,
-      "DOWN": 0.12538483563948113,
-      "RIGHT": -65.13215599
+      "UP": 2.23290038949502,
+      "LEFT": 28.207693879488627,
+      "DOWN": 1.3239997510364248,
+      "RIGHT": -49.709932208817314
     },
-    "[true, true, false, false, false, true, false, false, false, false, true]": {
-      "UP": 0.7331175440670172,
-      "LEFT": -10.0,
+    "[false, true, false, false, false, true, false, true, false, false, false]": {
+      "UP": 2.3267198526350485,
+      "LEFT": 0.520306705066107,
       "DOWN": -10.0,
-      "RIGHT": -9.171334807761358
+      "RIGHT": 18.62547811794552
     },
-    "[false, false, true, false, true, false, false, false, true, true, false]": {
-      "UP": 21.2747054572367,
+    "[true, false, false, false, false, false, true, false, true, false, false]": {
+      "UP": 1.8758670688819974,
       "LEFT": -34.39,
-      "DOWN": 1.8375774094408723,
-      "RIGHT": -0.04759262934225103
+      "DOWN": 25.225161332710233,
+      "RIGHT": -56.953279
     },
-    "[true, true, true, true, false, false, false, false, false, true, false]": {
-      "UP": -19.0,
-      "LEFT": -19.0,
+    "[true, false, false, false, false, true, false, false, false, false, true]": {
+      "UP": -0.06,
+      "LEFT": -10.0,
+      "DOWN": 17.237020619573162,
+      "RIGHT": -10.0
+    },
+    "[true, true, false, true, false, false, false, false, true, false, true]": {
+      "UP": -10.0,
+      "LEFT": -10.0,
       "DOWN": -19.0,
+      "RIGHT": 19.384829754866885
+    },
+    "[true, false, false, false, false, false, true, false, false, true, false]": {
+      "UP": 10.205278334515151,
+      "LEFT": 0.0,
+      "DOWN": -0.06,
+      "RIGHT": -34.39
+    },
+    "[false, true, false, false, true, false, false, true, false, true, false]": {
+      "UP": 1.3848423849909532,
+      "LEFT": 21.006381115826976,
+      "DOWN": -0.07058158051665815,
       "RIGHT": -19.0
     },
-    "[true, false, true, false, false, true, false, false, true, false, false]": {
-      "UP": 0.0,
+    "[false, true, false, true, false, false, false, true, false, false, false]": {
+      "UP": 28.036617618593116,
+      "LEFT": -46.8559,
+      "DOWN": 6.249797971760773,
+      "RIGHT": 7.584193476761782
+    },
+    "[false, false, true, false, false, false, true, false, true, false, true]": {
+      "UP": 3.947128305648257,
+      "LEFT": 17.84871019058114,
+      "DOWN": -19.0,
+      "RIGHT": -0.7057048345293794
+    },
+    "[false, false, true, false, true, false, false, false, true, false, true]": {
+      "UP": 21.284599788069496,
+      "LEFT": -71.7570463519,
+      "DOWN": 8.255903037308673,
+      "RIGHT": 10.41631460097967
+    },
+    "[false, false, true, false, false, true, false, true, false, false, false]": {
+      "UP": -10.0,
+      "LEFT": 0.542337112340252,
+      "DOWN": 0.413351732848913,
+      "RIGHT": 12.77744405364422
+    },
+    "[false, false, true, false, false, false, true, false, true, false, false]": {
+      "UP": -0.06,
+      "LEFT": 0.1519818512876827,
+      "DOWN": -9.590110156417452,
+      "RIGHT": 15.689837430298676
+    },
+    "[true, true, false, false, false, false, true, false, true, false, false]": {
+      "UP": -10.0,
+      "LEFT": 0.0,
+      "DOWN": 9.424222205720797,
+      "RIGHT": 0.0
+    },
+    "[false, true, false, false, false, false, true, true, false, false, true]": {
+      "UP": -27.1,
+      "LEFT": 6.211515155362757,
+      "DOWN": 21.31017957904957,
+      "RIGHT": 2.645635803642893
+    },
+    "[false, true, true, false, false, true, false, false, true, false, false]": {
+      "UP": -10.0,
+      "LEFT": 9.191585140619322,
+      "DOWN": -10.0,
+      "RIGHT": 0.0
+    },
+    "[false, true, false, false, false, false, true, false, false, true, false]": {
+      "UP": -10.0,
+      "LEFT": -0.21140049758455703,
+      "DOWN": 7.05136982851214,
+      "RIGHT": -0.17343
+    },
+    "[false, true, true, true, false, false, false, true, false, true, false]": {
+      "UP": 14.52581774526196,
       "LEFT": -19.0,
-      "DOWN": 28.490603892442202,
+      "DOWN": 0.0,
+      "RIGHT": -10.0
+    },
+    "[true, false, true, false, false, true, false, false, true, false, true]": {
+      "UP": -10.0,
+      "LEFT": -10.0,
+      "DOWN": 18.450760052234727,
       "RIGHT": -27.1
     },
-    "[true, false, true, false, true, false, false, false, false, false, true]": {
-      "UP": -27.1,
-      "LEFT": -40.951,
-      "DOWN": -19.0,
-      "RIGHT": 30.697117814945752
-    },
-    "[false, true, false, false, false, true, false, false, false, true, false]": {
-      "UP": 10.53916455670224,
-      "LEFT": 30.268159275073018,
-      "DOWN": -19.0486,
-      "RIGHT": 8.809730876051098
+    "[false, true, false, false, false, true, false, false, true, true, false]": {
+      "UP": 0.8730735334641881,
+      "LEFT": 0.5658900691470184,
+      "DOWN": -10.0,
+      "RIGHT": 21.86700908182782
     },
     "[false, true, false, true, false, false, false, false, true, true, false]": {
-      "UP": 0.6680733145115201,
-      "LEFT": 0.0,
-      "DOWN": 18.698757400446212,
-      "RIGHT": 0.9074570349487427
+      "UP": 0.8174146735564639,
+      "LEFT": -17.191270569236924,
+      "DOWN": 17.313213664802202,
+      "RIGHT": -0.03701657341420008
     },
-    "[false, true, true, false, true, false, false, false, true, false, false]": {
-      "UP": 25.338655572565052,
+    "[false, false, true, false, true, false, false, false, false, true, false]": {
+      "UP": 10.122523572656341,
+      "LEFT": 0.0,
+      "DOWN": 0.0,
+      "RIGHT": -0.06570000000000001
+    },
+    "[true, false, false, true, false, false, false, false, false, true, false]": {
+      "UP": -27.1,
+      "LEFT": 27.38977546283601,
+      "DOWN": -34.39,
+      "RIGHT": 0.0882426369532769
+    },
+    "[false, true, true, false, false, false, true, false, true, false, true]": {
+      "UP": -10.0,
+      "LEFT": 0.0,
+      "DOWN": -10.0,
+      "RIGHT": 5.993001734120479
+    },
+    "[false, false, true, false, false, true, false, true, false, false, true]": {
+      "UP": -9.13376811268569,
+      "LEFT": 0.8410995532832056,
+      "DOWN": 0.0,
+      "RIGHT": 17.116782250924043
+    },
+    "[false, false, true, true, false, false, false, false, true, false, true]": {
+      "UP": 0.0,
+      "LEFT": 3.194351130523628,
+      "DOWN": 14.888459880059095,
+      "RIGHT": -27.1
+    },
+    "[false, true, true, false, false, false, true, true, false, false, false]": {
+      "UP": -10.0,
+      "LEFT": -0.06,
+      "DOWN": 0.0,
+      "RIGHT": 3.208848596110033
+    },
+    "[false, false, true, true, false, false, false, false, false, false, true]": {
+      "UP": 15.629196618253275,
+      "LEFT": -0.06,
+      "DOWN": 0.0,
+      "RIGHT": -10.0
+    },
+    "[false, true, false, false, false, false, true, true, false, true, false]": {
+      "UP": -17.16941218421796,
+      "LEFT": 2.642542819063159,
+      "DOWN": 0.8270801710133515,
+      "RIGHT": 16.202139579699637
+    },
+    "[false, false, true, true, false, false, false, false, true, false, false]": {
+      "UP": -0.17205229129431232,
+      "LEFT": 17.08631634109696,
+      "DOWN": -0.10664702397799061,
+      "RIGHT": -10.0
+    },
+    "[false, true, false, false, true, false, false, false, true, false, false]": {
+      "UP": 26.444996195887658,
+      "LEFT": 4.211876638288119,
+      "DOWN": 7.960657823078201,
+      "RIGHT": -46.71085154224932
+    },
+    "[false, true, false, false, false, true, false, false, false, true, false]": {
+      "UP": 7.066653978415175,
+      "LEFT": 28.159107055768654,
+      "DOWN": -53.46163437379637,
+      "RIGHT": 13.725964636259063
+    },
+    "[true, true, false, false, true, false, false, true, false, false, true]": {
+      "UP": -10.0,
+      "LEFT": 3.285950651850369,
+      "DOWN": -10.0,
+      "RIGHT": -10.0
+    },
+    "[false, false, true, true, false, false, false, true, false, false, true]": {
+      "UP": 0.564842364893973,
+      "LEFT": 17.77071986790278,
+      "DOWN": 0.0,
+      "RIGHT": -9.857795611943239
+    },
+    "[false, true, true, true, false, false, false, true, false, false, false]": {
+      "UP": 0.0,
+      "LEFT": 0.0,
+      "DOWN": 21.782936993017557,
+      "RIGHT": -10.0
+    },
+    "[false, true, false, true, false, false, false, false, false, true, false]": {
+      "UP": 15.977383158939652,
       "LEFT": -10.0,
-      "DOWN": 0.7588260706650036,
+      "DOWN": 1.6051217478143833,
       "RIGHT": 0.0
     },
     "[true, true, false, true, false, false, false, false, true, false, false]": {
       "UP": -10.0,
-      "LEFT": 0.0,
-      "DOWN": -10.0,
-      "RIGHT": -1.6877343186517484
-    },
-    "[false, true, true, false, false, false, true, false, true, true, false]": {
-      "UP": 0.0,
-      "LEFT": 13.277861013673721,
-      "DOWN": -19.0,
-      "RIGHT": -0.03098241413056604
-    },
-    "[false, true, false, false, false, true, false, false, true, false, true]": {
-      "UP": 5.3204312292862594,
-      "LEFT": 0.0,
-      "DOWN": -9.49833563196179,
-      "RIGHT": 17.643743204578765
-    },
-    "[false, true, false, false, true, false, false, false, false, false, true]": {
-      "UP": 0.0,
-      "LEFT": 1.1034668774022534,
-      "DOWN": 13.512631688876343,
-      "RIGHT": 0.0
-    },
-    "[false, true, false, false, true, false, false, true, false, false, true]": {
-      "UP": 19.83580679802848,
-      "LEFT": 3.9609310691629847,
-      "DOWN": 1.841609657509374,
-      "RIGHT": -19.0
-    },
-    "[false, false, true, true, false, false, false, true, false, false, true]": {
-      "UP": 25.73455222199538,
-      "LEFT": 0.383502439568435,
-      "DOWN": 0.0,
-      "RIGHT": 0.04000000000000001
-    },
-    "[false, false, true, true, false, false, false, false, false, false, true]": {
-      "UP": 0.0,
-      "LEFT": -0.1177830279292993,
-      "DOWN": 14.695760707716628,
-      "RIGHT": 0.0
-    },
-    "[false, false, true, false, false, false, true, false, true, false, false]": {
-      "UP": -0.054489998738994516,
-      "LEFT": 18.81172239022825,
-      "DOWN": -10.0,
-      "RIGHT": 0.0
-    },
-    "[false, false, true, false, false, true, false, true, false, false, true]": {
-      "UP": -9.95501038877116,
-      "LEFT": 18.024258392902752,
-      "DOWN": 1.0539434211535188,
-      "RIGHT": 0.752346565541095
-    },
-    "[false, true, false, false, false, true, false, false, true, true, false]": {
-      "UP": 24.306404505164732,
-      "LEFT": 1.0679529294742327,
-      "DOWN": -10.0,
-      "RIGHT": 2.135244599569443
-    },
-    "[true, false, true, false, true, false, false, false, true, false, true]": {
-      "UP": 0.0,
-      "LEFT": -19.0,
-      "DOWN": -10.0,
-      "RIGHT": 21.008932877134313
-    },
-    "[false, true, true, false, true, false, false, true, false, false, true]": {
-      "UP": 0.0,
-      "LEFT": -10.0,
-      "DOWN": 11.66597029751936,
-      "RIGHT": -9.135494955532955
-    },
-    "[false, false, true, false, true, false, false, false, true, false, false]": {
-      "UP": 6.22512699833068,
-      "LEFT": -68.618940391,
-      "DOWN": 27.03837888948711,
-      "RIGHT": 7.999615531366858
-    },
-    "[true, true, true, false, false, false, true, false, true, true, false]": {
-      "UP": -27.1,
-      "LEFT": -27.1,
-      "DOWN": -27.1,
-      "RIGHT": -27.1
-    },
-    "[true, false, true, false, false, false, true, true, false, false, false]": {
-      "UP": 29.854154421050495,
-      "LEFT": -19.0,
-      "DOWN": 0.0,
-      "RIGHT": -10.0
-    },
-    "[true, false, true, false, false, false, true, false, false, true, false]": {
-      "UP": 7.488248817871256,
       "LEFT": -10.0,
       "DOWN": -10.0,
-      "RIGHT": -19.0
-    },
-    "[false, true, true, false, false, true, false, false, true, true, false]": {
-      "UP": -10.0,
-      "LEFT": 0.0,
-      "DOWN": -10.0,
-      "RIGHT": 14.741658581735892
-    },
-    "[false, true, true, false, false, true, false, true, false, false, true]": {
-      "UP": -19.0,
-      "LEFT": 1.5296400004204618,
-      "DOWN": -19.0,
-      "RIGHT": 8.869020603084456
-    },
-    "[true, true, false, false, true, false, false, false, false, true, false]": {
-      "UP": 0.4450036827070604,
-      "LEFT": 29.649382706741473,
-      "DOWN": -27.1,
-      "RIGHT": -34.39
-    },
-    "[false, true, true, true, false, false, false, false, true, false, true]": {
-      "UP": 10.010006950377663,
-      "LEFT": 0.0,
-      "DOWN": 0.0,
-      "RIGHT": 0.0
-    },
-    "[false, false, true, false, false, true, false, true, false, false, false]": {
-      "UP": 0.0,
-      "LEFT": -0.047866383288531066,
-      "DOWN": 14.351838744226129,
-      "RIGHT": -0.8744303441981254
-    },
-    "[false, false, true, false, false, false, true, false, true, true, false]": {
-      "UP": 4.068884777800582,
-      "LEFT": 0.0,
-      "DOWN": -10.0,
-      "RIGHT": 21.701577069585696
-    },
-    "[true, true, false, false, true, false, false, false, true, true, false]": {
-      "UP": -10.0,
-      "LEFT": 24.7827410172265,
-      "DOWN": 0.0,
-      "RIGHT": -34.39
-    },
-    "[false, true, true, true, false, false, false, false, true, true, false]": {
-      "UP": 2.0939589425457,
-      "LEFT": -19.0,
-      "DOWN": -3.4882413499999996,
-      "RIGHT": -10.0
-    },
-    "[true, false, true, false, true, false, false, false, true, true, false]": {
-      "UP": -10.0,
-      "LEFT": -10.0,
-      "DOWN": -19.0,
-      "RIGHT": 16.322339464705593
-    },
-    "[true, false, false, false, false, false, true, true, false, false, false]": {
-      "UP": 32.60168695522278,
-      "LEFT": -34.39,
-      "DOWN": 0.6306790153816177,
-      "RIGHT": -10.0
-    },
-    "[true, true, false, false, false, false, true, true, false, false, false]": {
-      "UP": -10.0,
-      "LEFT": 0.0,
-      "DOWN": 1.0144368677660118,
-      "RIGHT": -10.0
-    },
-    "[true, true, false, true, false, false, false, true, false, false, true]": {
-      "UP": -19.0,
-      "LEFT": 0.0,
-      "DOWN": -6.826557489493027,
-      "RIGHT": 24.28847225746809
-    },
-    "[false, true, true, false, true, false, false, true, false, true, false]": {
-      "UP": 0.8127741591430425,
-      "LEFT": -19.0,
-      "DOWN": 10.527926837793705,
-      "RIGHT": -10.0
-    },
-    "[false, true, true, false, true, false, false, false, true, false, true]": {
-      "UP": 0.0,
-      "LEFT": 0.0,
-      "DOWN": 20.153855990327223,
-      "RIGHT": -10.0
-    },
-    "[false, true, true, false, false, false, true, false, true, false, false]": {
-      "UP": 0.0,
-      "LEFT": 0.0,
-      "DOWN": 0.0,
-      "RIGHT": 5.767704711993821
-    },
-    "[true, true, false, false, true, false, false, true, false, false, false]": {
-      "UP": -10.0,
-      "LEFT": 2.1983414431883164,
-      "DOWN": -10.0,
-      "RIGHT": -10.0
-    },
-    "[false, true, false, false, false, false, true, true, false, false, false]": {
-      "UP": -19.0,
-      "LEFT": 0.0,
-      "DOWN": 0.4709727039271978,
-      "RIGHT": 19.796888322164126
-    },
-    "[false, true, true, false, false, false, true, true, false, true, false]": {
-      "UP": 0.0,
-      "LEFT": 0.0,
-      "DOWN": 0.0,
-      "RIGHT": 9.577702818291005
-    },
-    "[false, true, true, true, false, false, false, true, false, false, false]": {
-      "UP": 24.061336469156917,
-      "LEFT": -10.0,
-      "DOWN": 1.5669932655224874,
-      "RIGHT": 0.0
-    },
-    "[false, true, true, false, false, false, true, false, false, false, true]": {
-      "UP": 0.0,
-      "LEFT": 26.659457839380845,
-      "DOWN": 0.0,
-      "RIGHT": 4.687595946485094
-    },
-    "[true, false, true, false, false, false, true, true, false, true, false]": {
-      "UP": 25.778515103031545,
-      "LEFT": 0.0,
-      "DOWN": -19.0,
-      "RIGHT": 0.0
-    },
-    "[false, true, true, true, false, false, false, false, false, true, false]": {
-      "UP": 2.8235849340764014,
-      "LEFT": 0.0,
-      "DOWN": -0.4686307224596953,
-      "RIGHT": 0.0
+      "RIGHT": 1.744924535124561
     },
     "[true, true, false, false, false, false, true, false, false, true, false]": {
-      "UP": 0.0,
+      "UP": -10.0,
       "LEFT": -10.0,
-      "DOWN": 3.4571122581334954,
+      "DOWN": 0.8204506277540674,
+      "RIGHT": -27.1
+    },
+    "[false, false, true, false, false, true, false, false, false, true, false]": {
+      "UP": -74.58134171671,
+      "LEFT": 27.52546074141327,
+      "DOWN": 2.7070506992835193,
+      "RIGHT": 16.798762950610012
+    },
+    "[false, true, false, false, false, false, true, false, false, false, true]": {
+      "UP": -19.0,
+      "LEFT": 4.5149906050603965,
+      "DOWN": 21.00676380367384,
+      "RIGHT": 1.6518178085131332
+    },
+    "[false, true, false, false, false, true, false, false, true, false, true]": {
+      "UP": 14.789270105803615,
+      "LEFT": 0.0,
+      "DOWN": -19.0,
       "RIGHT": 0.0
     },
-    "[false, true, true, false, true, false, false, false, true, true, false]": {
-      "UP": 17.66475174423879,
-      "LEFT": -19.0,
-      "DOWN": 0.0,
-      "RIGHT": -19.0
-    },
-    "[true, false, true, false, true, false, false, true, false, true, false]": {
-      "UP": 0.0,
-      "LEFT": -10.0,
-      "DOWN": -10.0,
-      "RIGHT": 8.228922690148686
-    },
-    "[false, true, true, false, false, false, true, true, false, false, true]": {
-      "UP": -10.0,
+    "[false, true, false, false, false, true, false, false, false, false, true]": {
+      "UP": 13.991514401292191,
       "LEFT": 0.0,
-      "DOWN": 0.0,
-      "RIGHT": 22.32093286400693
-    },
-    "[true, false, false, false, false, false, true, false, true, false, true]": {
-      "UP": -0.2582431308436993,
-      "LEFT": 0.0,
-      "DOWN": 6.151216535469949,
-      "RIGHT": -8.456729403914863
-    },
-    "[false, true, true, false, false, true, false, false, false, true, false]": {
-      "UP": 0.0,
-      "LEFT": 2.9427009585727517,
-      "DOWN": -19.0,
-      "RIGHT": 22.350374176699887
-    },
-    "[false, true, true, false, false, true, false, false, true, false, true]": {
-      "UP": 0.0,
-      "LEFT": 0.0,
-      "DOWN": -10.0,
-      "RIGHT": 11.244145801563338
-    },
-    "[true, true, false, false, false, false, true, true, false, false, true]": {
-      "UP": 0.0,
-      "LEFT": -7.8768100086697705,
-      "DOWN": 17.31675109459301,
-      "RIGHT": -10.0
-    },
-    "[true, false, true, false, true, false, false, false, false, true, false]": {
-      "UP": 0.0,
-      "LEFT": -10.0,
-      "DOWN": -10.0,
-      "RIGHT": 1.5197311231114388
-    },
-    "[true, false, true, true, false, false, false, true, false, true, false]": {
-      "UP": 0.0,
-      "LEFT": 14.268975724718603,
       "DOWN": 0.0,
       "RIGHT": 0.0
     },
-    "[true, false, true, false, false, true, false, true, false, false, true]": {
-      "UP": -10.0,
-      "LEFT": -9.18934010292961,
-      "DOWN": 15.709776597128638,
-      "RIGHT": -10.0
+    "[false, true, true, false, false, true, false, true, false, false, true]": {
+      "UP": -34.35689950811789,
+      "LEFT": 0.48193441609672316,
+      "DOWN": -10.0,
+      "RIGHT": 5.113273590592023
     },
-    "[false, true, true, false, false, true, false, true, false, true, false]": {
-      "UP": -10.0,
-      "LEFT": 0.0,
-      "DOWN": -19.0,
-      "RIGHT": 16.452889821036653
-    },
-    "[true, false, true, false, false, false, true, false, false, false, true]": {
-      "UP": 14.357207624670709,
-      "LEFT": -10.0,
-      "DOWN": 0.0,
-      "RIGHT": -10.0
-    },
-    "[true, false, false, false, false, true, false, false, false, true, false]": {
+    "[false, true, true, false, true, false, false, true, false, false, false]": {
       "UP": -0.06,
-      "LEFT": -5.128356370115534,
-      "DOWN": 6.782995289971398,
-      "RIGHT": -10.0
-    },
-    "[true, true, false, false, true, false, false, true, false, false, true]": {
-      "UP": -10.0,
-      "LEFT": 10.057441837487715,
-      "DOWN": -10.0,
-      "RIGHT": 0.0
-    },
-    "[true, true, true, true, false, false, false, false, true, false, true]": {
-      "UP": -27.1,
-      "LEFT": -34.39,
-      "DOWN": -27.1,
-      "RIGHT": -34.39
-    },
-    "[true, true, false, false, false, true, false, true, false, true, false]": {
-      "UP": 15.603462747602581,
-      "LEFT": -10.0,
-      "DOWN": -10.0,
-      "RIGHT": -10.0
-    },
-    "[true, false, true, false, true, false, false, true, false, false, false]": {
-      "UP": -10.0,
       "LEFT": 0.0,
-      "DOWN": -10.0,
-      "RIGHT": 8.741918995760217
-    },
-    "[false, true, true, false, true, false, false, false, false, true, false]": {
-      "UP": 0.7636881611043009,
-      "LEFT": 0.0,
-      "DOWN": 8.741268626629045,
+      "DOWN": 1.3804183885466605,
       "RIGHT": -10.0
+    },
+    "[false, false, true, false, false, false, true, false, true, true, false]": {
+      "UP": 0.0,
+      "LEFT": 1.4982372100938612,
+      "DOWN": -19.0,
+      "RIGHT": 16.877200305723647
+    },
+    "[false, true, false, false, false, true, false, false, true, false, false]": {
+      "UP": 13.645497755228892,
+      "LEFT": 0.0,
+      "DOWN": -26.582143691587014,
+      "RIGHT": -0.008280633386868375
     },
     "[true, true, false, false, true, false, false, false, true, false, true]": {
       "UP": -10.0,
-      "LEFT": 16.387884211958816,
-      "DOWN": 0.0,
-      "RIGHT": 0.0
+      "LEFT": 17.980004774306053,
+      "DOWN": 0.04000000000000001,
+      "RIGHT": -10.0
     },
-    "[true, false, true, false, false, false, true, false, true, false, true]": {
-      "UP": 17.366244102174385,
-      "LEFT": -10.0,
-      "DOWN": 0.0,
-      "RIGHT": -6.825284498935046
-    },
-    "[true, false, false, false, false, true, false, false, true, true, false]": {
+    "[false, true, false, false, true, false, false, false, true, false, true]": {
       "UP": 0.0,
-      "LEFT": 0.0,
-      "DOWN": 0.1987742894403679,
-      "RIGHT": 0.0
+      "LEFT": 19.347261252722706,
+      "DOWN": 2.680399847799186,
+      "RIGHT": -18.93197791328293
     },
-    "[true, true, true, false, true, false, false, false, true, true, false]": {
-      "UP": -40.951,
-      "LEFT": -40.951,
-      "DOWN": -46.8559,
-      "RIGHT": -46.8559
+    "[false, false, true, false, true, false, false, false, true, false, false]": {
+      "UP": 25.774157271574023,
+      "LEFT": -19.0,
+      "DOWN": 5.767656368164282,
+      "RIGHT": 2.911387787978155
     },
-    "[true, false, true, false, false, false, true, false, true, true, false]": {
-      "UP": 11.310560444915387,
-      "LEFT": 0.0,
-      "DOWN": -10.0,
-      "RIGHT": -10.0
-    },
-    "[true, false, true, true, false, false, false, false, true, false, false]": {
-      "UP": -10.0,
-      "LEFT": 2.3210921006781526,
-      "DOWN": -10.0,
-      "RIGHT": -10.0
-    },
-    "[true, true, false, false, false, false, true, false, false, false, true]": {
-      "UP": -19.0,
-      "LEFT": -10.0,
-      "DOWN": 15.935809307528256,
-      "RIGHT": -19.0
-    },
-    "[true, true, false, false, false, true, false, false, false, true, false]": {
-      "UP": 17.676899481942378,
-      "LEFT": -8.90117319349403,
-      "DOWN": -10.0,
-      "RIGHT": -10.0
-    },
-    "[false, true, true, true, false, false, false, true, false, false, true]": {
-      "UP": 0.0,
-      "LEFT": -10.0,
-      "DOWN": 23.907719419217845,
-      "RIGHT": -10.0
-    },
-    "[true, true, true, false, false, true, false, true, false, false, true]": {
-      "UP": -19.0,
-      "LEFT": -27.1,
-      "DOWN": -27.1,
-      "RIGHT": -19.0
-    },
-    "[true, false, true, true, false, false, false, false, true, false, true]": {
-      "UP": -10.0,
-      "LEFT": 6.960835464222736,
-      "DOWN": -10.0,
-      "RIGHT": -10.0
-    },
-    "[true, true, true, false, false, true, false, false, true, true, false]": {
-      "UP": -27.1,
-      "LEFT": -27.1,
-      "DOWN": -27.1,
-      "RIGHT": -33.44024650382013
-    },
-    "[false, true, true, false, false, false, true, true, false, false, false]": {
-      "UP": 0.0,
-      "LEFT": 10.339670450151633,
-      "DOWN": 0.0,
-      "RIGHT": 0.0
-    },
-    "[true, false, true, false, true, false, false, false, true, false, false]": {
-      "UP": -10.0,
-      "LEFT": -10.0,
-      "DOWN": 0.0,
-      "RIGHT": 12.436853902988972
-    },
-    "[true, false, false, false, true, false, false, false, true, true, false]": {
-      "UP": 0.0,
-      "LEFT": 8.901391749833255,
-      "DOWN": 0.0,
-      "RIGHT": 0.0
-    },
-    "[true, false, false, true, false, false, false, true, false, true, false]": {
-      "UP": -10.0,
-      "LEFT": 14.82272756699546,
-      "DOWN": -10.0,
-      "RIGHT": 0.0
-    },
-    "[false, true, true, false, true, false, false, true, false, false, false]": {
-      "UP": 1.7305442664765345,
-      "LEFT": 0.0,
-      "DOWN": 0.0,
-      "RIGHT": -10.0
-    },
-    "[false, true, true, false, true, false, false, false, false, false, true]": {
-      "UP": 6.591175135369207,
-      "LEFT": 0.0,
-      "DOWN": 0.0,
-      "RIGHT": 0.0
-    },
-    "[true, true, false, false, true, false, false, false, true, false, false]": {
-      "UP": 0.0,
-      "LEFT": 15.568450003076652,
-      "DOWN": 0.0,
+    "[false, true, false, false, true, false, false, true, false, false, true]": {
+      "UP": 1.5657439598073966,
+      "LEFT": 3.3549357750945603,
+      "DOWN": 20.015957721958113,
       "RIGHT": -10.0
     },
     "[true, true, false, false, false, true, false, true, false, false, false]": {
-      "UP": 22.607696807200742,
+      "UP": 20.07334885750477,
       "LEFT": -10.0,
       "DOWN": -10.0,
-      "RIGHT": 0.0
-    },
-    "[true, true, false, true, false, false, false, false, false, true, false]": {
-      "UP": 0.0,
-      "LEFT": -10.0,
-      "DOWN": 0.0,
-      "RIGHT": 6.846772522773994
-    },
-    "[true, false, true, false, false, true, false, true, false, true, false]": {
-      "UP": -10.0,
-      "LEFT": -19.0,
-      "DOWN": 16.27469972154862,
       "RIGHT": -10.0
     },
-    "[false, true, true, false, false, true, false, true, false, false, false]": {
-      "UP": 0.0,
-      "LEFT": 11.489934609052508,
-      "DOWN": 0.0,
-      "RIGHT": -0.02712636075903048
-    },
-    "[true, false, false, true, false, false, false, true, false, false, false]": {
-      "UP": -8.82316949505109,
-      "LEFT": 8.877444525192344,
-      "DOWN": -19.0,
-      "RIGHT": 0.0
-    },
-    "[true, true, false, false, false, true, false, false, true, true, false]": {
-      "UP": 16.587533811128104,
-      "LEFT": 0.0,
-      "DOWN": 0.0,
-      "RIGHT": 0.0
-    },
-    "[true, true, true, false, true, false, false, true, false, false, true]": {
-      "UP": -27.1,
-      "LEFT": -27.1,
-      "DOWN": -19.0,
-      "RIGHT": -23.04412475327237
-    },
-    "[true, true, true, true, false, false, false, true, false, true, false]": {
-      "UP": -10.0,
+    "[true, false, true, false, false, true, false, false, true, false, false]": {
+      "UP": -19.0,
       "LEFT": -10.0,
-      "DOWN": -17.97653917469846,
+      "DOWN": 21.600022012770626,
+      "RIGHT": -10.0
+    },
+    "[true, true, false, false, false, false, true, false, true, true, false]": {
+      "UP": 0.0,
+      "LEFT": -10.0,
+      "DOWN": 13.839745413697576,
+      "RIGHT": 0.0
+    },
+    "[true, false, true, true, false, false, false, false, true, false, false]": {
+      "UP": -10.0,
+      "LEFT": 9.486054312803558,
+      "DOWN": 0.0,
       "RIGHT": -19.0
     },
-    "[true, false, true, false, false, true, false, true, false, false, false]": {
-      "UP": -10.0,
-      "LEFT": -10.0,
-      "DOWN": 5.608775514640457,
-      "RIGHT": 0.0
-    },
-    "[true, true, false, true, false, false, false, true, false, true, false]": {
-      "UP": -10.0,
-      "LEFT": -10.0,
-      "DOWN": 0.0,
-      "RIGHT": 18.838238884145735
-    },
-    "[true, true, false, false, false, true, false, false, true, false, false]": {
-      "UP": 0.8452049100969732,
-      "LEFT": -0.06,
-      "DOWN": -10.0,
+    "[true, false, true, false, false, false, true, false, true, true, false]": {
+      "UP": 15.374135628552626,
+      "LEFT": -9.679470978081076,
+      "DOWN": -9.964000000000002,
       "RIGHT": -10.0
     },
-    "[true, true, false, false, false, true, false, false, true, false, true]": {
-      "UP": 10.165719437599263,
+    "[true, false, true, false, true, false, false, true, false, false, false]": {
+      "UP": -0.06,
       "LEFT": 0.0,
-      "DOWN": 0.49807301204508553,
-      "RIGHT": 0.0
+      "DOWN": 0.0,
+      "RIGHT": 9.264679519099577
     },
-    "[true, true, false, false, true, false, false, false, false, false, true]": {
-      "UP": -10.0,
-      "LEFT": 5.879040239013425,
+    "[true, false, true, false, false, false, true, false, false, true, false]": {
+      "UP": 6.770356713563821,
+      "LEFT": -10.0,
       "DOWN": 0.0,
       "RIGHT": -10.0
     },
-    "[true, true, false, true, false, false, false, true, false, false, false]": {
-      "UP": 0.0,
-      "LEFT": -10.0,
-      "DOWN": -8.71052825257773,
-      "RIGHT": 17.52596347875308
+    "[true, true, false, false, true, false, false, false, false, true, false]": {
+      "UP": -10.0,
+      "LEFT": 24.72137064858701,
+      "DOWN": 0.0,
+      "RIGHT": 0.0
     },
-    "[true, true, true, false, false, true, false, true, false, false, false]": {
-      "UP": -27.1,
-      "LEFT": -27.1,
+    "[false, true, true, false, false, false, true, false, false, false, true]": {
+      "UP": -19.0,
+      "LEFT": 0.0,
+      "DOWN": 0.0,
+      "RIGHT": 20.501047272225943
+    },
+    "[false, true, true, false, true, false, false, true, false, false, true]": {
+      "UP": 8.378341530905562,
+      "LEFT": -10.0,
+      "DOWN": 0.9955082854077717,
+      "RIGHT": -10.0
+    },
+    "[false, true, true, false, false, true, false, true, false, true, false]": {
+      "UP": -19.0,
+      "LEFT": 0.0,
       "DOWN": -27.1,
-      "RIGHT": -27.1
-    },
-    "[true, false, false, false, true, false, false, false, true, false, true]": {
-      "UP": -10.0,
-      "LEFT": 0.38664077624383514,
-      "DOWN": 0.0,
-      "RIGHT": 5.434099024817105
-    },
-    "[true, false, false, true, false, false, false, true, false, false, true]": {
-      "UP": 0.0,
-      "LEFT": 0.0,
-      "DOWN": 0.0,
-      "RIGHT": 5.581259131202535
+      "RIGHT": 7.235630199908188
     },
     "[true, false, true, false, false, true, false, false, false, true, false]": {
       "UP": -10.0,
+      "LEFT": -9.86613361299165,
+      "DOWN": 5.095582611988311,
+      "RIGHT": 0.0
+    },
+    "[true, true, false, true, false, false, false, true, false, true, false]": {
+      "UP": -19.0,
       "LEFT": -10.0,
-      "DOWN": 8.069965413673382,
+      "DOWN": 0.0,
+      "RIGHT": 14.497334328154622
+    },
+    "[false, true, false, false, false, false, true, true, false, false, false]": {
+      "UP": 0.0,
+      "LEFT": 12.880664713152527,
+      "DOWN": 0.0,
+      "RIGHT": 1.1115170893015163
+    },
+    "[true, true, false, true, false, false, false, false, true, true, false]": {
+      "UP": -19.0,
+      "LEFT": -10.0,
+      "DOWN": -10.0,
+      "RIGHT": 16.19062844739573
+    },
+    "[true, false, true, false, false, false, true, true, false, false, false]": {
+      "UP": 23.995912660874673,
+      "LEFT": -10.0,
+      "DOWN": -19.0,
+      "RIGHT": 0.0
+    },
+    "[false, true, true, false, true, false, false, false, true, true, false]": {
+      "UP": 0.0,
+      "LEFT": -9.362479937120277,
+      "DOWN": 14.039224611238343,
+      "RIGHT": 0.0
+    },
+    "[true, false, true, false, true, false, false, false, false, true, false]": {
+      "UP": -10.0,
+      "LEFT": -9.964000000000002,
+      "DOWN": -10.0,
+      "RIGHT": 2.4343486658699147
+    },
+    "[false, true, true, false, false, true, false, false, false, true, false]": {
+      "UP": 0.0,
+      "LEFT": 0.0,
+      "DOWN": -10.0,
+      "RIGHT": 24.08584868311061
+    },
+    "[true, false, true, false, true, false, false, false, true, true, false]": {
+      "UP": 0.0,
+      "LEFT": 0.0,
+      "DOWN": 0.0,
+      "RIGHT": 12.012006208338828
+    },
+    "[true, true, false, false, false, true, false, true, false, true, false]": {
+      "UP": 11.465246610667897,
+      "LEFT": -7.502852658358767,
+      "DOWN": -10.0,
+      "RIGHT": -10.0
+    },
+    "[false, true, true, true, false, false, false, false, true, false, true]": {
+      "UP": 0.7269550937943494,
+      "LEFT": -10.0,
+      "DOWN": -0.128655,
+      "RIGHT": -10.0
+    },
+    "[true, false, true, false, true, false, false, false, false, false, true]": {
+      "UP": -10.0,
+      "LEFT": -10.0,
+      "DOWN": -19.0,
+      "RIGHT": 19.44689981327132
+    },
+    "[false, true, true, false, false, true, false, false, true, true, false]": {
+      "UP": -46.8559,
+      "LEFT": 0.0,
+      "DOWN": 0.0,
+      "RIGHT": 15.769833795955222
+    },
+    "[false, false, true, false, true, false, false, false, true, true, false]": {
+      "UP": 19.577570559327544,
+      "LEFT": -19.0,
+      "DOWN": 2.491643410576329,
+      "RIGHT": 5.647922901622115
+    },
+    "[true, true, false, true, false, false, false, false, false, true, false]": {
+      "UP": 0.0,
+      "LEFT": 0.0,
+      "DOWN": -9.388583275007887,
+      "RIGHT": 3.194085928926989
+    },
+    "[false, true, true, true, false, false, false, false, true, true, false]": {
+      "UP": 6.433238089238916,
+      "LEFT": 0.0,
+      "DOWN": 0.0,
+      "RIGHT": 0.0
+    },
+    "[true, true, false, false, true, false, false, false, true, true, false]": {
+      "UP": 0.0,
+      "LEFT": 21.026569015120895,
+      "DOWN": -7.2310677106625185,
+      "RIGHT": -19.0
+    },
+    "[true, true, false, true, false, false, false, false, false, false, true]": {
+      "UP": 0.0,
+      "LEFT": 0.0,
+      "DOWN": -10.0,
+      "RIGHT": 15.649354405551877
+    },
+    "[true, true, false, false, false, false, true, false, false, false, true]": {
+      "UP": 0.0,
+      "LEFT": -10.0,
+      "DOWN": 16.977898900511875,
+      "RIGHT": -9.370121031952149
+    },
+    "[true, true, true, true, false, false, false, false, false, false, true]": {
+      "UP": 0.0,
+      "LEFT": 0.0,
+      "DOWN": 0.0,
+      "RIGHT": 0.1773840338684671
+    },
+    "[true, true, false, false, false, true, false, false, true, true, false]": {
+      "UP": 14.519710239004883,
+      "LEFT": -10.0,
+      "DOWN": -10.0,
+      "RIGHT": -10.0
+    },
+    "[false, false, true, false, true, false, false, true, false, true, false]": {
+      "UP": -0.015000000000000003,
+      "LEFT": -19.0,
+      "DOWN": 15.049997380134325,
+      "RIGHT": 0.0
+    },
+    "[false, true, true, false, false, false, true, true, false, false, true]": {
+      "UP": -10.0,
+      "LEFT": 3.5487545656745163,
+      "DOWN": -19.0,
+      "RIGHT": 18.852147342435334
+    },
+    "[false, true, true, false, false, true, false, false, false, false, true]": {
+      "UP": -10.035243550600795,
+      "LEFT": -0.06,
+      "DOWN": -10.0,
+      "RIGHT": -0.06
+    },
+    "[true, true, false, false, true, false, false, false, false, false, true]": {
+      "UP": -10.0,
+      "LEFT": 5.5241279012637285,
+      "DOWN": -17.884866840638953,
+      "RIGHT": -10.0
+    },
+    "[false, true, false, false, true, false, false, false, false, false, true]": {
+      "UP": 18.509132813234462,
+      "LEFT": 1.4089978912784682,
+      "DOWN": 0.0,
+      "RIGHT": -18.852823214925756
+    },
+    "[true, true, true, false, false, true, false, false, true, false, true]": {
+      "UP": -34.39,
+      "LEFT": -40.951,
+      "DOWN": -40.951,
+      "RIGHT": -40.951
+    },
+    "[false, true, true, false, true, false, false, false, false, true, false]": {
+      "UP": 5.190509998028382,
+      "LEFT": -8.715850732194001,
+      "DOWN": -0.7676608636461901,
+      "RIGHT": -10.0
+    },
+    "[true, true, true, false, true, false, false, true, false, true, false]": {
+      "UP": -27.1,
+      "LEFT": -34.39,
+      "DOWN": -27.1,
+      "RIGHT": -27.1
+    },
+    "[false, true, true, true, false, false, false, true, false, false, true]": {
+      "UP": -0.8366797459262444,
+      "LEFT": -10.0,
+      "DOWN": 17.866536449451534,
       "RIGHT": -10.0
     },
     "[true, false, true, false, false, true, false, false, true, true, false]": {
       "UP": -10.0,
       "LEFT": -10.0,
-      "DOWN": 14.430881107560607,
-      "RIGHT": 0.0
-    },
-    "[true, false, true, true, false, false, false, true, false, false, false]": {
-      "UP": -10.0,
-      "LEFT": 6.428739307663643,
-      "DOWN": -10.0,
-      "RIGHT": 0.0
-    },
-    "[true, false, false, false, false, false, true, false, false, false, true]": {
-      "UP": -0.06,
-      "LEFT": -7.933219431304128,
-      "DOWN": 12.380992129215432,
+      "DOWN": 0.04000000000000001,
       "RIGHT": -10.0
     },
-    "[false, true, true, false, false, true, false, false, false, false, true]": {
+    "[false, true, true, false, false, false, true, false, true, true, false]": {
       "UP": -10.0,
-      "LEFT": -0.06,
-      "DOWN": 0.0,
-      "RIGHT": -0.06
+      "LEFT": -0.738381700670677,
+      "DOWN": -9.545331428209648,
+      "RIGHT": 6.683976588392559
     },
-    "[true, true, true, false, true, false, false, false, false, true, false]": {
-      "UP": -27.1,
+    "[true, true, false, false, false, true, false, false, true, false, true]": {
+      "UP": 1.8430685298566598,
+      "LEFT": -10.0,
+      "DOWN": 0.0,
+      "RIGHT": 0.0
+    },
+    "[true, true, false, false, false, false, true, true, false, true, false]": {
+      "UP": -10.0,
+      "LEFT": -10.0,
+      "DOWN": 10.78836048043905,
+      "RIGHT": -10.0
+    },
+    "[true, true, true, true, false, false, false, false, false, true, false]": {
+      "UP": -18.97923384325135,
       "LEFT": -19.0,
       "DOWN": -19.0,
-      "RIGHT": -27.1
-    },
-    "[true, false, true, true, false, false, false, false, false, false, true]": {
-      "UP": -10.0,
-      "LEFT": 4.005811473480538,
-      "DOWN": -10.0,
-      "RIGHT": -10.0
-    },
-    "[true, false, false, false, false, false, true, true, false, false, true]": {
-      "UP": 0.0,
-      "LEFT": -10.0,
-      "DOWN": 12.36865834979941,
-      "RIGHT": -10.0
-    },
-    "[true, true, true, false, true, false, false, true, false, false, false]": {
-      "UP": 0.0,
-      "LEFT": 0.0,
-      "DOWN": 0.0,
-      "RIGHT": -10.0
-    },
-    "[false, true, true, true, false, false, false, false, false, false, true]": {
-      "UP": 12.190777832801022,
-      "LEFT": 0.0,
-      "DOWN": 0.0,
-      "RIGHT": 0.0
+      "RIGHT": -8.486439768208971
     },
     "[true, false, false, false, true, false, false, false, true, false, false]": {
-      "UP": -10.0,
-      "LEFT": 0.0,
+      "UP": 0.0,
+      "LEFT": 0.32318222412943953,
       "DOWN": 0.0,
-      "RIGHT": 3.748788683363948
+      "RIGHT": 3.860086474864576
     },
-    "[true, true, true, false, false, true, false, true, false, true, false]": {
-      "UP": -27.1,
-      "LEFT": -27.1,
+    "[true, false, true, false, true, false, false, true, false, true, false]": {
+      "UP": -10.0,
+      "LEFT": -8.655053040880821,
+      "DOWN": -10.0,
+      "RIGHT": 12.267200048176033
+    },
+    "[true, false, true, false, false, true, false, true, false, true, false]": {
+      "UP": 0.0,
+      "LEFT": -18.90781946981739,
+      "DOWN": 7.927961537205334,
+      "RIGHT": 0.0
+    },
+    "[false, true, true, false, false, true, false, false, true, false, true]": {
+      "UP": -19.0,
+      "LEFT": 1.7699856008734025,
       "DOWN": -34.39,
-      "RIGHT": -27.1
+      "RIGHT": 4.217780769643345
     },
-    "[true, true, true, false, false, false, true, true, false, false, true]": {
-      "UP": -40.951,
-      "LEFT": -40.951,
-      "DOWN": -40.951,
-      "RIGHT": -40.951
-    },
-    "[true, false, true, false, false, false, true, false, true, false, false]": {
-      "UP": 3.791917910550242,
+    "[false, true, true, false, true, false, false, false, false, false, true]": {
+      "UP": -0.027025013849328462,
       "LEFT": -10.0,
-      "DOWN": -10.0,
+      "DOWN": 5.897085218214021,
       "RIGHT": -10.0
     },
-    "[false, true, true, true, false, false, false, false, true, false, false]": {
-      "UP": -0.5620333794654665,
+    "[true, false, false, false, false, true, false, false, false, true, false]": {
+      "UP": 10.290729258224957,
       "LEFT": -10.0,
-      "DOWN": 1.5418236370065954,
-      "RIGHT": -10.0
-    },
-    "[true, true, true, true, false, false, false, true, false, false, false]": {
-      "UP": 0.0,
-      "LEFT": 0.0,
-      "DOWN": -10.0,
-      "RIGHT": -10.0
-    },
-    "[true, false, true, true, false, false, false, true, false, false, true]": {
-      "UP": 0.0,
-      "LEFT": 9.324375506482959,
       "DOWN": 0.0,
       "RIGHT": -10.0
     },
-    "[true, true, true, true, false, false, false, false, true, true, false]": {
-      "UP": -40.951,
-      "LEFT": -40.951,
-      "DOWN": -40.951,
-      "RIGHT": -40.951
-    },
-    "[true, false, false, false, false, true, false, true, false, true, false]": {
-      "UP": 0.0,
-      "LEFT": 0.0,
-      "DOWN": 2.926305681562207,
-      "RIGHT": -9.964000000000002
-    },
-    "[true, true, true, false, false, true, false, false, true, false, false]": {
-      "UP": -10.0,
+    "[true, false, true, false, false, false, true, true, false, false, true]": {
+      "UP": 16.784116816874022,
       "LEFT": -10.0,
-      "DOWN": -10.0,
-      "RIGHT": 0.0
-    },
-    "[true, true, true, false, false, false, true, true, false, true, false]": {
-      "UP": -19.0,
-      "LEFT": -27.1,
-      "DOWN": -19.0,
-      "RIGHT": -19.0
-    },
-    "[true, true, true, false, false, true, false, false, false, false, true]": {
-      "UP": -10.0,
-      "LEFT": -10.0,
-      "DOWN": -10.0,
-      "RIGHT": 0.0
-    },
-    "[true, true, true, false, false, false, true, false, false, false, true]": {
-      "UP": -10.0,
-      "LEFT": -19.0,
-      "DOWN": -19.0,
-      "RIGHT": -19.0
-    },
-    "[true, true, true, false, true, false, false, false, true, false, false]": {
-      "UP": -10.0,
-      "LEFT": -6.681780521140439,
-      "DOWN": -10.0,
+      "DOWN": -34.39,
       "RIGHT": -10.0
     },
-    "[true, true, true, false, false, true, false, false, false, true, false]": {
-      "UP": -19.0,
+    "[true, true, false, false, true, false, false, false, true, false, false]": {
+      "UP": -10.0,
+      "LEFT": 13.545804502556155,
+      "DOWN": 0.0,
+      "RIGHT": -10.0
+    },
+    "[true, false, false, true, false, false, false, true, false, true, false]": {
+      "UP": 0.0,
+      "LEFT": 9.599158773105485,
+      "DOWN": 0.0,
+      "RIGHT": 0.0
+    },
+    "[true, true, true, false, false, true, false, true, false, false, false]": {
+      "UP": -26.511277938851848,
       "LEFT": -19.0,
-      "DOWN": -10.0,
+      "DOWN": -18.53863691945679,
       "RIGHT": -19.0
+    },
+    "[false, true, true, false, true, false, false, false, true, false, false]": {
+      "UP": 18.12718898392178,
+      "LEFT": -19.0,
+      "DOWN": 0.0,
+      "RIGHT": -19.0
+    },
+    "[true, false, true, false, false, true, false, true, false, false, true]": {
+      "UP": -19.0,
+      "LEFT": -10.0,
+      "DOWN": 16.657070770012265,
+      "RIGHT": -10.0
+    },
+    "[false, true, true, false, true, false, false, false, true, false, true]": {
+      "UP": 16.804069185450214,
+      "LEFT": -19.0,
+      "DOWN": 0.0,
+      "RIGHT": 0.0
     },
     "[true, true, false, false, false, false, true, false, true, false, true]": {
       "UP": 0.0,
       "LEFT": -10.0,
-      "DOWN": 2.206698970785067,
+      "DOWN": 5.153415369853024,
       "RIGHT": 0.0
     },
-    "[true, true, true, false, false, true, false, false, true, false, true]": {
-      "UP": -23.740452869398027,
+    "[false, true, true, true, false, false, false, false, false, true, false]": {
+      "UP": 8.749218682784486,
+      "LEFT": -9.117578938202094,
+      "DOWN": 0.0,
+      "RIGHT": -10.0
+    },
+    "[true, true, true, false, false, false, true, false, true, true, false]": {
+      "UP": -40.951,
+      "LEFT": -40.951,
+      "DOWN": -40.951,
+      "RIGHT": -40.951
+    },
+    "[true, false, true, true, false, false, false, true, false, true, false]": {
+      "UP": -19.0,
+      "LEFT": 12.524051887818457,
+      "DOWN": -10.0,
+      "RIGHT": -10.0
+    },
+    "[true, true, true, false, true, false, false, true, false, false, true]": {
+      "UP": -46.8559,
+      "LEFT": -46.8559,
+      "DOWN": -52.17031,
+      "RIGHT": -46.8559
+    },
+    "[true, false, true, true, false, false, false, false, false, false, true]": {
+      "UP": 0.0,
+      "LEFT": -0.06,
+      "DOWN": -10.0,
+      "RIGHT": -10.0
+    },
+    "[true, true, true, false, false, true, false, false, true, true, false]": {
+      "UP": -34.39,
       "LEFT": -27.1,
+      "DOWN": -34.39,
+      "RIGHT": -34.39
+    },
+    "[true, false, false, false, false, false, true, false, false, false, true]": {
+      "UP": -0.06,
+      "LEFT": -9.203875241772334,
+      "DOWN": 16.30936899631624,
+      "RIGHT": -10.0
+    },
+    "[true, true, false, false, false, false, true, true, false, false, true]": {
+      "UP": -10.0,
+      "LEFT": -10.0,
+      "DOWN": 15.881956745752772,
+      "RIGHT": -10.0
+    },
+    "[false, true, true, false, false, false, true, true, false, true, false]": {
+      "UP": -19.0,
+      "LEFT": 3.64001001030425,
+      "DOWN": -10.0,
+      "RIGHT": 0.0
+    },
+    "[true, false, false, true, false, false, false, true, false, false, true]": {
+      "UP": -10.0,
+      "LEFT": 2.9586340829961966,
+      "DOWN": -10.0,
+      "RIGHT": -0.7345990463382321
+    },
+    "[true, true, false, false, false, true, false, false, false, true, false]": {
+      "UP": 9.12347969065403,
+      "LEFT": -10.0,
+      "DOWN": 0.0,
+      "RIGHT": -8.933382870294409
+    },
+    "[true, true, true, true, false, false, false, true, false, true, false]": {
+      "UP": -27.1,
+      "LEFT": -19.0,
       "DOWN": -27.1,
+      "RIGHT": -24.22768131374606
+    },
+    "[true, true, true, false, false, true, false, false, false, true, false]": {
+      "UP": -10.0,
+      "LEFT": -19.0,
+      "DOWN": -19.0,
       "RIGHT": -19.0
     },
-    "[false, true, true, false, false, true, false, false, true, false, false]": {
+    "[true, false, true, false, false, false, true, false, false, false, true]": {
+      "UP": 1.810737501221218,
+      "LEFT": -10.0,
+      "DOWN": -19.0,
+      "RIGHT": -10.0
+    },
+    "[true, true, true, false, true, false, false, false, true, false, true]": {
       "UP": -10.0,
+      "LEFT": -19.0,
+      "DOWN": -19.0,
+      "RIGHT": -19.0
+    },
+    "[false, true, true, false, true, false, false, true, false, true, false]": {
+      "UP": 0.0,
+      "LEFT": -10.0,
+      "DOWN": 7.677613926032796,
+      "RIGHT": 0.0
+    },
+    "[false, true, false, true, false, false, false, false, true, false, false]": {
+      "UP": 0.0,
       "LEFT": 0.0,
       "DOWN": 0.0,
-      "RIGHT": 3.5334568186277338
+      "RIGHT": 13.150400043768173
+    },
+    "[true, true, true, false, false, true, false, true, false, false, true]": {
+      "UP": -46.8559,
+      "LEFT": -42.01856191400285,
+      "DOWN": -40.951,
+      "RIGHT": -46.8559
+    },
+    "[true, false, true, false, false, false, true, false, true, false, true]": {
+      "UP": 13.217383149473234,
+      "LEFT": 0.0,
+      "DOWN": 0.0,
+      "RIGHT": -9.842216241969801
+    },
+    "[true, false, false, false, true, false, false, false, true, true, false]": {
+      "UP": 0.0,
+      "LEFT": 18.745403900426474,
+      "DOWN": 0.0,
+      "RIGHT": 0.0
+    },
+    "[false, true, true, false, false, false, true, false, true, false, false]": {
+      "UP": -10.0,
+      "LEFT": -0.06,
+      "DOWN": -19.0,
+      "RIGHT": 2.2336462665773924
+    },
+    "[true, false, true, true, false, false, false, true, false, false, true]": {
+      "UP": 0.0,
+      "LEFT": 11.341163461817269,
+      "DOWN": 0.0,
+      "RIGHT": -10.0
+    },
+    "[true, true, true, false, true, false, false, false, true, true, false]": {
+      "UP": -27.1,
+      "LEFT": -27.1,
+      "DOWN": -30.975300909446226,
+      "RIGHT": -27.1
+    },
+    "[true, true, true, false, false, false, true, true, false, false, true]": {
+      "UP": -34.39,
+      "LEFT": -34.39,
+      "DOWN": -40.951,
+      "RIGHT": -34.39
+    },
+    "[true, false, true, false, false, true, false, true, false, false, false]": {
+      "UP": -10.0,
+      "LEFT": -10.0,
+      "DOWN": 2.030084619279619,
+      "RIGHT": -10.0
+    },
+    "[true, true, true, true, false, false, false, true, false, false, false]": {
+      "UP": -19.0,
+      "LEFT": -27.1,
+      "DOWN": -19.0,
+      "RIGHT": -19.0
+    },
+    "[true, false, true, false, false, false, true, false, true, false, false]": {
+      "UP": 7.803364960905861,
+      "LEFT": 0.0,
+      "DOWN": -10.0,
+      "RIGHT": -10.0
+    },
+    "[true, false, true, true, false, false, false, false, true, false, true]": {
+      "UP": -10.0,
+      "LEFT": 10.236449288450176,
+      "DOWN": -10.0,
+      "RIGHT": -10.0
+    },
+    "[true, true, true, false, true, false, false, false, false, true, false]": {
+      "UP": -10.0,
+      "LEFT": -10.0,
+      "DOWN": -19.0,
+      "RIGHT": -19.0
+    },
+    "[true, false, true, false, true, false, false, false, true, false, true]": {
+      "UP": -10.0,
+      "LEFT": -10.0,
+      "DOWN": 0.0,
+      "RIGHT": 12.189637747217139
+    },
+    "[true, false, false, false, false, false, true, true, false, false, true]": {
+      "UP": 0.0,
+      "LEFT": -9.079707002534239,
+      "DOWN": 13.542615202565807,
+      "RIGHT": 0.0
+    },
+    "[true, true, false, true, false, false, false, true, false, false, false]": {
+      "UP": 0.0,
+      "LEFT": 0.0,
+      "DOWN": 0.0,
+      "RIGHT": 9.464552772147693
+    },
+    "[true, true, true, false, false, true, false, false, false, false, true]": {
+      "UP": -10.0,
+      "LEFT": 0.0,
+      "DOWN": -10.0,
+      "RIGHT": 0.0
+    },
+    "[false, true, true, false, false, true, false, true, false, false, false]": {
+      "UP": 0.0,
+      "LEFT": 5.867716694868916,
+      "DOWN": -10.0,
+      "RIGHT": -1.6544083609887514
+    },
+    "[true, false, true, false, true, false, false, false, true, false, false]": {
+      "UP": 0.0,
+      "LEFT": -10.0,
+      "DOWN": -8.169233313822808,
+      "RIGHT": 8.300610100922954
     },
     "[true, true, true, false, false, false, true, false, true, false, true]": {
       "UP": -27.1,
-      "LEFT": -27.1,
-      "DOWN": -19.0,
-      "RIGHT": -19.0
-    },
-    "[true, true, true, false, false, false, true, false, true, false, false]": {
-      "UP": -10.0,
-      "LEFT": -10.0,
-      "DOWN": -10.0,
-      "RIGHT": -19.0
-    },
-    "[true, true, true, true, false, false, false, false, false, false, true]": {
-      "UP": -10.0,
-      "LEFT": 0.0,
-      "DOWN": -10.0,
-      "RIGHT": 0.0
-    },
-    "[true, true, true, false, true, false, false, true, false, true, false]": {
-      "UP": -27.1,
-      "LEFT": -27.1,
-      "DOWN": -27.1,
-      "RIGHT": -19.0
-    },
-    "[true, true, true, true, false, false, false, true, false, false, true]": {
-      "UP": -27.1,
-      "LEFT": -27.1,
-      "DOWN": -19.0,
-      "RIGHT": -19.0
-    },
-    "[true, true, true, false, true, false, false, false, true, false, true]": {
-      "UP": -27.1,
-      "LEFT": -27.1,
+      "LEFT": -19.0,
       "DOWN": -19.0,
       "RIGHT": -27.1
     },
-    "[true, true, true, false, true, false, false, false, false, false, true]": {
-      "UP": -10.0,
-      "LEFT": -10.0,
-      "DOWN": -10.0,
-      "RIGHT": -10.0
+    "[true, true, true, false, false, true, false, true, false, true, false]": {
+      "UP": -46.8559,
+      "LEFT": -40.951,
+      "DOWN": -46.8559,
+      "RIGHT": -40.951
     },
-    "[true, true, true, false, false, false, true, true, false, false, false]": {
+    "[true, true, false, false, false, true, false, false, true, false, false]": {
+      "UP": 2.1393391231498495,
+      "LEFT": 0.0,
+      "DOWN": -10.0,
+      "RIGHT": 0.0
+    },
+    "[true, true, false, true, false, false, false, true, false, false, true]": {
       "UP": 0.0,
       "LEFT": 0.0,
       "DOWN": 0.0,
+      "RIGHT": 7.394792432540894
+    },
+    "[true, true, true, false, false, true, false, false, true, false, false]": {
+      "UP": -19.0,
+      "LEFT": -19.0,
+      "DOWN": -10.0,
+      "RIGHT": -19.0
+    },
+    "[true, false, false, false, false, false, true, false, true, false, true]": {
+      "UP": 10.259736106586796,
+      "LEFT": 0.0,
+      "DOWN": 0.0,
+      "RIGHT": 0.0
+    },
+    "[true, false, false, false, true, false, false, false, true, false, true]": {
+      "UP": -19.0,
+      "LEFT": 12.9080956522121,
+      "DOWN": 0.0,
+      "RIGHT": 0.0
+    },
+    "[true, true, true, false, true, false, false, false, true, false, false]": {
+      "UP": -10.0,
+      "LEFT": -10.0,
+      "DOWN": -10.0,
+      "RIGHT": -19.0
+    },
+    "[true, true, true, false, true, false, false, true, false, false, false]": {
+      "UP": 0.0,
+      "LEFT": -10.0,
+      "DOWN": 0.0,
+      "RIGHT": 0.0
+    },
+    "[true, true, true, false, false, false, true, true, false, true, false]": {
+      "UP": -40.951,
+      "LEFT": -34.39,
+      "DOWN": -34.39,
+      "RIGHT": -34.39
+    },
+    "[true, true, true, false, false, false, true, true, false, false, false]": {
+      "UP": -10.0,
+      "LEFT": -19.0,
+      "DOWN": -19.0,
+      "RIGHT": -19.0
+    },
+    "[true, false, false, false, false, true, false, true, false, true, false]": {
+      "UP": 0.0,
+      "LEFT": 0.0,
+      "DOWN": 3.0886318725766424,
       "RIGHT": -10.0
     },
-    "[true, true, true, true, false, false, false, false, true, false, false]": {
+    "[false, true, true, true, false, false, false, false, false, false, true]": {
+      "UP": 3.8108650078949697,
+      "LEFT": 0.0,
+      "DOWN": -0.066555,
+      "RIGHT": -10.0
+    },
+    "[true, true, true, true, false, false, false, true, false, false, true]": {
+      "UP": -10.0,
+      "LEFT": -10.0,
+      "DOWN": -19.0,
+      "RIGHT": -10.0
+    },
+    "[false, true, true, false, false, false, true, false, false, true, false]": {
+      "UP": -10.0,
+      "LEFT": 0.0,
+      "DOWN": 0.0,
+      "RIGHT": 0.0
+    },
+    "[true, true, true, true, false, false, false, false, true, false, true]": {
+      "UP": -34.39,
+      "LEFT": -27.1,
+      "DOWN": -27.1,
+      "RIGHT": -34.39
+    },
+    "[true, false, true, true, false, false, false, true, false, false, false]": {
+      "UP": -10.0,
+      "LEFT": 10.800053364126523,
+      "DOWN": 0.0,
+      "RIGHT": 0.0
+    },
+    "[true, true, true, false, false, false, true, false, false, false, true]": {
+      "UP": -19.0,
+      "LEFT": -10.0,
+      "DOWN": -10.0,
+      "RIGHT": -19.0
+    },
+    "[true, false, false, false, false, true, false, false, true, true, false]": {
+      "UP": -1.8650000000000002,
+      "LEFT": 0.0,
+      "DOWN": 1.321366524976502,
+      "RIGHT": -8.22544238049586
+    },
+    "[true, false, false, true, false, false, false, true, false, false, false]": {
+      "UP": -19.0,
+      "LEFT": -0.603705931719771,
+      "DOWN": -10.0,
+      "RIGHT": 9.99473652800165
+    },
+    "[true, true, true, true, false, false, false, false, true, true, false]": {
+      "UP": -34.39,
+      "LEFT": -40.951,
+      "DOWN": -40.951,
+      "RIGHT": -40.951
+    },
+    "[true, true, false, false, false, false, true, true, false, false, false]": {
+      "UP": 0.0,
+      "LEFT": 0.0,
+      "DOWN": 2.2494124804416553,
+      "RIGHT": 0.0
+    },
+    "[true, true, false, false, false, true, false, false, false, false, true]": {
       "UP": 0.0,
       "LEFT": -10.0,
       "DOWN": -10.0,
-      "RIGHT": 0.0
+      "RIGHT": -10.0
     },
-    "[false, true, true, false, false, false, true, false, false, true, false]": {
-      "UP": 0.0,
-      "LEFT": 0.5297726728348445,
+    "[true, true, true, false, false, false, true, false, false, true, false]": {
+      "UP": -10.0,
+      "LEFT": 0.0,
       "DOWN": 0.0,
       "RIGHT": 0.0
+    },
+    "[true, true, true, false, true, false, false, false, false, false, true]": {
+      "UP": -10.0,
+      "LEFT": 0.0,
+      "DOWN": 0.6668203814058827,
+      "RIGHT": -10.0
     }
   }
 }
